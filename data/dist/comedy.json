@@ -416,7 +416,7 @@
   {
     "title": "Christmas in Connecticut",
     "year": 1945,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/oH1hM9wOZZflPZ5smKqWXvLXcyX.jpg"
   },
   {
@@ -1944,6 +1944,12 @@
     "poster": "/kJNXMni0ObOXLth6v9xpUhWbtrp.jpg"
   },
   {
+    "title": "Ugly, Dirty and Bad",
+    "year": 1976,
+    "rating": 7.7,
+    "poster": "/rl2wUqZAZSEXymyvH3U7onEQfMN.jpg"
+  },
+  {
     "title": "Bugsy Malone",
     "year": 1976,
     "rating": 6.8,
@@ -2576,7 +2582,7 @@
   {
     "title": "Grease 2",
     "year": 1982,
-    "rating": 4.6,
+    "rating": 4.7,
     "poster": "/ufWc8AR5D66lwB2UZvZ9xvGcDSD.jpg"
   },
   {
@@ -4100,7 +4106,7 @@
   {
     "title": "Mac and Me",
     "year": 1988,
-    "rating": 3.4,
+    "rating": 3.5,
     "poster": "/gZsIgK2W9K6e1ebNro3WT7u5yGX.jpg"
   },
   {
@@ -7626,6 +7632,12 @@
     "poster": "/s8VOVTywXZIIHqdEjkCZziH0ebq.jpg"
   },
   {
+    "title": "Soul Food",
+    "year": 1997,
+    "rating": 7.1,
+    "poster": "/97t6YjxjTpwQ439MJcPiPDrMAg0.jpg"
+  },
+  {
     "title": "Spice World",
     "year": 1997,
     "rating": 3.8,
@@ -11102,7 +11114,7 @@
   {
     "title": "Spy Kids 3: Game Over",
     "year": 2003,
-    "rating": 4.4,
+    "rating": 4.5,
     "poster": "/buA8dN4zLNr0dYBeKfHfMnEfdLE.jpg"
   },
   {
@@ -12308,7 +12320,7 @@
   {
     "title": "Last Holiday",
     "year": 2006,
-    "rating": 6.6,
+    "rating": 6.7,
     "poster": "/2SkM1AHIgCQgdOboER6euPKTxGF.jpg"
   },
   {
@@ -12812,7 +12824,7 @@
   {
     "title": "Behind the Mask: The Rise of Leslie Vernon",
     "year": 2006,
-    "rating": 6.6,
+    "rating": 6.7,
     "poster": "/vie8a3z219Zsw81eAsM58B6VFEn.jpg"
   },
   {
@@ -13838,7 +13850,7 @@
   {
     "title": "Happy Days",
     "year": 1978,
-    "rating": 8.7,
+    "rating": 8.6,
     "poster": "/tNpqrXxHfFptO1N7lBZredY97AG.jpg"
   },
   {
@@ -14840,7 +14852,7 @@
   {
     "title": "Roohi",
     "year": 2021,
-    "rating": 4.4,
+    "rating": 4.3,
     "poster": "/10kCy34fbgU9nI5ScfMcCGebNgo.jpg"
   },
   {
@@ -15140,7 +15152,7 @@
   {
     "title": "Jayeshbhai Jordaar",
     "year": 2022,
-    "rating": 6,
+    "rating": 6.1,
     "poster": "/dv93VspYwwNPbvdB0AcddhiDrGU.jpg"
   },
   {
@@ -15560,7 +15572,7 @@
   {
     "title": "Miami Bici",
     "year": 2020,
-    "rating": 6,
+    "rating": 6.1,
     "poster": "/ebbFi9j56KryfLJ3NXLwWd8mMJ1.jpg"
   },
   {
@@ -15662,7 +15674,7 @@
   {
     "title": "The Addams Family 2",
     "year": 2021,
-    "rating": 5.4,
+    "rating": 5.5,
     "poster": "/ld7YB9vBRp1GM1DT3KmFWSmtBPB.jpg"
   },
   {
@@ -16414,6 +16426,12 @@
     "year": 2022,
     "rating": 6.8,
     "poster": "/n1SlTeEv3dNJB3gF9AHAVElQ6LO.jpg"
+  },
+  {
+    "title": "I Play Rocky",
+    "year": 2026,
+    "rating": 8.2,
+    "poster": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg"
   },
   {
     "title": "Varisu",
@@ -18446,7 +18464,7 @@
   {
     "title": "Ghosted",
     "year": 2023,
-    "rating": 5.8,
+    "rating": 5.9,
     "poster": "/liLN69YgoovHVgmlHJ876PKi5Yi.jpg"
   },
   {
@@ -20534,7 +20552,7 @@
   {
     "title": "Book Club: The Next Chapter",
     "year": 2023,
-    "rating": 5.6,
+    "rating": 5.7,
     "poster": "/lXoeOcWWhPpLH1wzTIhOx8jydBo.jpg"
   },
   {
@@ -22220,7 +22238,7 @@
   {
     "title": "Dhamaal 4",
     "year": 2026,
-    "rating": 6.5,
+    "rating": 6.6,
     "poster": "/oVij5aEEE6iI4PxB4i0CgKp8h0m.jpg"
   },
   {
@@ -22696,6 +22714,12 @@
     "year": 2025,
     "rating": 6.5,
     "poster": "/xmMHGz9dVRaMY6rRAlEX4W0Wdhm.jpg"
+  },
+  {
+    "title": "Wicker",
+    "year": 2026,
+    "rating": 7.3,
+    "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg"
   },
   {
     "title": "The Road Within",
@@ -23540,7 +23564,7 @@
   {
     "title": "Fist Fight",
     "year": 2017,
-    "rating": 5.7,
+    "rating": 5.6,
     "poster": "/huRhv4IZDk2ds0DIDkI6uxdmb6J.jpg"
   },
   {
@@ -24044,7 +24068,7 @@
   {
     "title": "Dulhaniya Le Aaeegi",
     "year": 2026,
-    "rating": 6.8,
+    "rating": 6.4,
     "poster": "/dNLoaglvhEYvDGSXnn1mBvE7PVG.jpg"
   },
   {
@@ -24548,7 +24572,7 @@
   {
     "title": "You Can See Everything",
     "year": 2026,
-    "rating": 9,
+    "rating": 8.8,
     "poster": "/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg"
   },
   {
@@ -24620,7 +24644,7 @@
   {
     "title": "Guardians",
     "year": 2017,
-    "rating": 4,
+    "rating": 4.1,
     "poster": "/sGHAoGdxD9CeJxr1mvKHjgt8eqj.jpg"
   },
   {
@@ -25756,6 +25780,12 @@
     "year": 2018,
     "rating": 7.5,
     "poster": "/awN7MPVHcubWEqfo7T5jidx3xYY.jpg"
+  },
+  {
+    "title": "Guarding Stars",
+    "year": 2026,
+    "rating": 6.1,
+    "poster": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg"
   },
   {
     "title": "The Spy Who Dumped Me",

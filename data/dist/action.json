@@ -1550,7 +1550,7 @@
   {
     "title": "Runaway Train",
     "year": 1985,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/yEvMuhIdwPhhEtikAihxUTM1u75.jpg"
   },
   {
@@ -3956,7 +3956,7 @@
   {
     "title": "Fantastic Four",
     "year": 2005,
-    "rating": 5.7,
+    "rating": 5.8,
     "poster": "/4YMcYEFS8sFuW3soP1HVmgR3cSm.jpg"
   },
   {
@@ -4184,7 +4184,7 @@
   {
     "title": "Driven",
     "year": 2001,
-    "rating": 4.6,
+    "rating": 4.7,
     "poster": "/8tJ4Ya8yEyxCMihDumEyvwvUuLB.jpg"
   },
   {
@@ -5750,7 +5750,7 @@
   {
     "title": "Spy Kids 3: Game Over",
     "year": 2003,
-    "rating": 4.4,
+    "rating": 4.5,
     "poster": "/buA8dN4zLNr0dYBeKfHfMnEfdLE.jpg"
   },
   {
@@ -7538,7 +7538,7 @@
   {
     "title": "Shootout at Lokhandwala",
     "year": 2007,
-    "rating": 7.1,
+    "rating": 7.2,
     "poster": "/6p8ddG6t8FzJTFNYODG27Er0Pdn.jpg"
   },
   {
@@ -8660,7 +8660,7 @@
   {
     "title": "Lone Survivor",
     "year": 2013,
-    "rating": 7.5,
+    "rating": 7.4,
     "poster": "/zaBIrloyhGK7iNTZMb3f9SARsl8.jpg"
   },
   {
@@ -8672,7 +8672,7 @@
   {
     "title": "Malik",
     "year": 2021,
-    "rating": 7.9,
+    "rating": 8,
     "poster": "/kFBvlw5oiHghwqraQNhqpljsg91.jpg"
   },
   {
@@ -8756,7 +8756,7 @@
   {
     "title": "My Hero Academia: Heroes Rising",
     "year": 2019,
-    "rating": 7.8,
+    "rating": 7.7,
     "poster": "/kpWsIkfXrnQ1pmR79qAHHq7DPxc.jpg"
   },
   {
@@ -9986,7 +9986,7 @@
   {
     "title": "War of the Worlds",
     "year": 2025,
-    "rating": 2.5,
+    "rating": 2.4,
     "poster": "/yvirUYrva23IudARHn3mMGVxWqM.jpg"
   },
   {
@@ -11102,7 +11102,7 @@
   {
     "title": "Ghosted",
     "year": 2023,
-    "rating": 5.8,
+    "rating": 5.9,
     "poster": "/liLN69YgoovHVgmlHJ876PKi5Yi.jpg"
   },
   {
@@ -14030,7 +14030,7 @@
   {
     "title": "Jilla",
     "year": 2014,
-    "rating": 6.2,
+    "rating": 6.3,
     "poster": "/kUBsvLoyzgxTqTvuiE0PmJHpsRU.jpg"
   },
   {
@@ -14156,7 +14156,7 @@
   {
     "title": "Street Fighter",
     "year": 2026,
-    "rating": 6.1,
+    "rating": 6,
     "poster": "/ccxdepKqORLwccbzvO4eAGkN0IC.jpg"
   },
   {
@@ -14222,7 +14222,7 @@
   {
     "title": "Dhamaal 4",
     "year": 2026,
-    "rating": 6.5,
+    "rating": 6.6,
     "poster": "/oVij5aEEE6iI4PxB4i0CgKp8h0m.jpg"
   },
   {
@@ -14264,7 +14264,7 @@
   {
     "title": "Mardaani 3",
     "year": 2026,
-    "rating": 6.1,
+    "rating": 6,
     "poster": "/dHxLBtHw4InwsVumnthupZYz6NM.jpg"
   },
   {
@@ -14516,7 +14516,7 @@
   {
     "title": "Troll 2",
     "year": 2025,
-    "rating": 5.3,
+    "rating": 5.4,
     "poster": "/p6xAExLNFbHcLfvSuvLPoM8aqZU.jpg"
   },
   {
@@ -15098,7 +15098,7 @@
   {
     "title": "The Hunger Games: Sunrise on the Reaping",
     "year": 2026,
-    "rating": 7.6,
+    "rating": 7.5,
     "poster": "/nzIXSQNgYZwFOMrmv0d0I3ulvkM.jpg"
   },
   {
@@ -15248,7 +15248,7 @@
   {
     "title": "The Odyssey",
     "year": 2026,
-    "rating": 8.4,
+    "rating": 8.3,
     "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
   },
   {
@@ -15342,6 +15342,12 @@
     "poster": "/8ehYxUh5MWE41AeE9gkHE8DKzvB.jpg"
   },
   {
+    "title": "By Any Means",
+    "year": 2026,
+    "rating": 6.5,
+    "poster": "/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg"
+  },
+  {
     "title": "Godzilla Minus Zero",
     "year": 2026,
     "rating": 7.8,
@@ -15370,6 +15376,12 @@
     "year": 2017,
     "rating": 7.4,
     "poster": "/3vYhLLxrTtZLysXtIWktmd57Snv.jpg"
+  },
+  {
+    "title": "O.M: Operation Mole",
+    "year": 2026,
+    "rating": 8.8,
+    "poster": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg"
   },
   {
     "title": "The Runner",
@@ -15520,6 +15532,12 @@
     "year": 2015,
     "rating": 7.5,
     "poster": "/ncWuEzxnXqssxRfHghZuUAIezCo.jpg"
+  },
+  {
+    "title": "Your Mother Your Mother Your Mother",
+    "year": 2026,
+    "rating": 6.6,
+    "poster": "/58g3PjU11nBszOWc836lC8t2Mzi.jpg"
   },
   {
     "title": "Incredibles 2",
@@ -15758,7 +15776,7 @@
   {
     "title": "Blast",
     "year": 2026,
-    "rating": 7.3,
+    "rating": 7.2,
     "poster": "/lpsUpXieodUhN6DlK9ZDnjkysLk.jpg"
   },
   {
@@ -15782,7 +15800,7 @@
   {
     "title": "Puli",
     "year": 2015,
-    "rating": 4.4,
+    "rating": 4.3,
     "poster": "/svgNzSnoZNZoz02QLhgvfDDA11J.jpg"
   },
   {
@@ -16232,7 +16250,7 @@
   {
     "title": "Guardians",
     "year": 2017,
-    "rating": 4,
+    "rating": 4.1,
     "poster": "/sGHAoGdxD9CeJxr1mvKHjgt8eqj.jpg"
   },
   {
@@ -18298,12 +18316,6 @@
     "year": 2021,
     "rating": 8.3,
     "poster": "/kC7fVtCkJACwPBaRr2hlj2whfKX.jpg"
-  },
-  {
-    "title": "Wrong Turn",
-    "year": 2021,
-    "rating": 5.6,
-    "poster": "/4U1SBHmwHkNA0eHZ2n1CuiC1K1g.jpg"
   },
   {
     "title": "Black Panther: Wakanda Forever",

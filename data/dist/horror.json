@@ -116,7 +116,7 @@
   {
     "title": "Bride of Frankenstein",
     "year": 1935,
-    "rating": 7.8,
+    "rating": 7.7,
     "poster": "/5241zUwe7rC17MNc2QpCBKKdp1N.jpg"
   },
   {
@@ -902,7 +902,7 @@
   {
     "title": "Phantasm",
     "year": 1979,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/eR0uJ0Wje1lYJ4aHEpkcjgIM8d7.jpg"
   },
   {
@@ -1018,6 +1018,12 @@
     "year": 1980,
     "rating": 5.8,
     "poster": "/jeDVKkeCk9U75a0TZ4mezylXy3j.jpg"
+  },
+  {
+    "title": "Christmas Evil",
+    "year": 1980,
+    "rating": 5.6,
+    "poster": "/c3R6U8sOGoyY45Ovqho0DkqB5hK.jpg"
   },
   {
     "title": "An American Werewolf in London",
@@ -2618,7 +2624,7 @@
   {
     "title": "In Dreams",
     "year": 1999,
-    "rating": 5.5,
+    "rating": 5.4,
     "poster": "/q3Q00fCgeZGjAYaiwbfTMuIrUb0.jpg"
   },
   {
@@ -2996,7 +3002,7 @@
   {
     "title": "Uzumaki",
     "year": 2000,
-    "rating": 6.1,
+    "rating": 6,
     "poster": "/dS5ZG1qgjCIZWO1OvJOhbG46PaL.jpg"
   },
   {
@@ -3788,7 +3794,7 @@
   {
     "title": "Behind the Mask: The Rise of Leslie Vernon",
     "year": 2006,
-    "rating": 6.6,
+    "rating": 6.7,
     "poster": "/vie8a3z219Zsw81eAsM58B6VFEn.jpg"
   },
   {
@@ -4568,7 +4574,7 @@
   {
     "title": "Roohi",
     "year": 2021,
-    "rating": 4.4,
+    "rating": 4.3,
     "poster": "/10kCy34fbgU9nI5ScfMcCGebNgo.jpg"
   },
   {
@@ -4724,7 +4730,7 @@
   {
     "title": "The Haunting of Molly Hartley",
     "year": 2008,
-    "rating": 4,
+    "rating": 3.9,
     "poster": "/XSy8BKHIa19yMAt7XyO2s9oIT5.jpg"
   },
   {
@@ -6548,7 +6554,7 @@
   {
     "title": "Nikita Roy",
     "year": 2025,
-    "rating": 5.4,
+    "rating": 5.3,
     "poster": "/aFJQSWies9Qw2NwBORneBCgFlG3.jpg"
   },
   {
@@ -7182,12 +7188,6 @@
     "poster": "/ippySSXam9UHw6j8g3aH8WxC9LU.jpg"
   },
   {
-    "title": "Elevation",
-    "year": 2024,
-    "rating": 5.7,
-    "poster": "/tnfc0NJ3BzhJrGJhkkEd6MHBdq5.jpg"
-  },
-  {
     "title": "The Disappointments Room",
     "year": 2016,
     "rating": 4,
@@ -7460,7 +7460,7 @@
   {
     "title": "Infested",
     "year": 2023,
-    "rating": 6.2,
+    "rating": 6.1,
     "poster": "/dY98PkUAbIGUUg0FhXEcOkbzHIZ.jpg"
   },
   {

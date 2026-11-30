@@ -422,7 +422,7 @@
   {
     "title": "Christmas in Connecticut",
     "year": 1945,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/oH1hM9wOZZflPZ5smKqWXvLXcyX.jpg"
   },
   {
@@ -1334,7 +1334,7 @@
   {
     "title": "Romeo and Juliet",
     "year": 1968,
-    "rating": 7.6,
+    "rating": 7.5,
     "poster": "/vaBQKLbSWkXGTOlsz9ARdJP4lvg.jpg"
   },
   {
@@ -1342,6 +1342,12 @@
     "year": 1968,
     "rating": 6.9,
     "poster": "/oODAwa2AK3fXvK93GCbq7dFLZPi.jpg"
+  },
+  {
+    "title": "War and Peace",
+    "year": 1965,
+    "rating": 8.3,
+    "poster": "/tvMJ84g2lx2XusA29wvOeaanwWZ.jpg"
   },
   {
     "title": "Cactus Flower",
@@ -6080,7 +6086,7 @@
   {
     "title": "Last Holiday",
     "year": 2006,
-    "rating": 6.6,
+    "rating": 6.7,
     "poster": "/2SkM1AHIgCQgdOboER6euPKTxGF.jpg"
   },
   {
@@ -8576,7 +8582,7 @@
   {
     "title": "Sense and Sensibility",
     "year": 2026,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg"
   },
   {
@@ -9842,7 +9848,7 @@
   {
     "title": "Lore",
     "year": 2012,
-    "rating": 7.1,
+    "rating": 7,
     "poster": "/1yWoAyREEPDfyVnOgHUVfLVitmZ.jpg"
   },
   {
@@ -9926,7 +9932,7 @@
   {
     "title": "Book Club: The Next Chapter",
     "year": 2023,
-    "rating": 5.6,
+    "rating": 5.7,
     "poster": "/lXoeOcWWhPpLH1wzTIhOx8jydBo.jpg"
   },
   {
@@ -12196,6 +12202,12 @@
     "year": 2020,
     "rating": 6.3,
     "poster": "/bP7u19opmHXYeTCUwGjlLldmUMc.jpg"
+  },
+  {
+    "title": "Guarding Stars",
+    "year": 2026,
+    "rating": 6.1,
+    "poster": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg"
   },
   {
     "title": "Ladies in Black",

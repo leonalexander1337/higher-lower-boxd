@@ -32,7 +32,7 @@
   {
     "title": "Bride of Frankenstein",
     "year": 1935,
-    "rating": 7.8,
+    "rating": 7.7,
     "poster": "/5241zUwe7rC17MNc2QpCBKKdp1N.jpg"
   },
   {
@@ -560,7 +560,7 @@
   {
     "title": "Phantasm",
     "year": 1979,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/eR0uJ0Wje1lYJ4aHEpkcjgIM8d7.jpg"
   },
   {
@@ -3176,7 +3176,7 @@
   {
     "title": "War of the Worlds",
     "year": 2025,
-    "rating": 2.5,
+    "rating": 2.4,
     "poster": "/yvirUYrva23IudARHn3mMGVxWqM.jpg"
   },
   {
@@ -4000,6 +4000,12 @@
     "year": 2017,
     "rating": 6.1,
     "poster": "/qz3mvkpTOQOEqzxenvaaObOMarj.jpg"
+  },
+  {
+    "title": "Elevation",
+    "year": 2024,
+    "rating": 5.7,
+    "poster": "/tnfc0NJ3BzhJrGJhkkEd6MHBdq5.jpg"
   },
   {
     "title": "Lucia",
