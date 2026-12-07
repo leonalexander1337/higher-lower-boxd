@@ -312,6 +312,12 @@
     "poster": "/ynawR42jT8ueNWO0ZSBoclr4WoC.jpg"
   },
   {
+    "title": "The Man Who Came to Dinner",
+    "year": 1941,
+    "rating": 7.5,
+    "poster": "/3k6KVD9RKADkfFzHLE4ho9yWumO.jpg"
+  },
+  {
     "title": "Meet John Doe",
     "year": 1941,
     "rating": 7.6,
@@ -1196,7 +1202,7 @@
   {
     "title": "Guide",
     "year": 1965,
-    "rating": 8.4,
+    "rating": 8.3,
     "poster": "/a31qY8UA4hsJdwFrollZ1iRzukC.jpg"
   },
   {
@@ -1334,7 +1340,7 @@
   {
     "title": "Romeo and Juliet",
     "year": 1968,
-    "rating": 7.5,
+    "rating": 7.6,
     "poster": "/vaBQKLbSWkXGTOlsz9ARdJP4lvg.jpg"
   },
   {
@@ -2246,7 +2252,7 @@
   {
     "title": "Mannequin",
     "year": 1987,
-    "rating": 6,
+    "rating": 6.1,
     "poster": "/oHMA8euTiZdDFXDi5zaIQQXwl0K.jpg"
   },
   {
@@ -5096,7 +5102,7 @@
   {
     "title": "Gadar: Ek Prem Katha",
     "year": 2001,
-    "rating": 7.3,
+    "rating": 7.4,
     "poster": "/yItg48ViirZHWmuD15reEyMfr4x.jpg"
   },
   {
@@ -7522,6 +7528,12 @@
     "year": 2009,
     "rating": 6.8,
     "poster": "/6stnAm1wSek8ZrislwK4xGTyCnt.jpg"
+  },
+  {
+    "title": "Miracle in Cell No. 7",
+    "year": 2019,
+    "rating": 8.2,
+    "poster": "/bOth4QmNyEkalwahfPCfiXjNh1r.jpg"
   },
   {
     "title": "Silver Linings Playbook",
@@ -11136,6 +11148,12 @@
     "poster": "/7Pd6ChSQjSXy4snJiorSdzg2cG3.jpg"
   },
   {
+    "title": "I Want Your Sex",
+    "year": 2026,
+    "rating": 5.8,
+    "poster": "/pR7SIX3AwqdoD96OI44oLG98e7g.jpg"
+  },
+  {
     "title": "Hot Frosty",
     "year": 2024,
     "rating": 5.3,
@@ -11390,7 +11408,7 @@
   {
     "title": "La bola negra",
     "year": 2026,
-    "rating": 8.2,
+    "rating": 8.1,
     "poster": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg"
   },
   {
@@ -11542,6 +11560,12 @@
     "year": 2018,
     "rating": 7,
     "poster": "/hKHZhUbIyUAjcSrqJThFGYIR6kI.jpg"
+  },
+  {
+    "title": "The Bronze",
+    "year": 2015,
+    "rating": 6.1,
+    "poster": "/Ah2nD3Kml59svErVsz6DUsxlJ8.jpg"
   },
   {
     "title": "How to Talk to Girls at Parties",
@@ -12740,7 +12764,7 @@
   {
     "title": "Jexi",
     "year": 2019,
-    "rating": 6.1,
+    "rating": 6,
     "poster": "/sizYjc8lAFStRZXtI1uRBDsOTt6.jpg"
   },
   {

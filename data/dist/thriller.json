@@ -780,12 +780,6 @@
     "poster": "/hqxzpgJse54AcX1Mt1c6raXS290.jpg"
   },
   {
-    "title": "The Wicker Man",
-    "year": 1973,
-    "rating": 7.5,
-    "poster": "/wwtrXRL8SiOWxhwLEvw7iBgYh0g.jpg"
-  },
-  {
     "title": "Airport 1975",
     "year": 1974,
     "rating": 5.8,
@@ -1448,7 +1442,7 @@
   {
     "title": "Commando",
     "year": 1985,
-    "rating": 6.7,
+    "rating": 6.8,
     "poster": "/ollPAAAgZ7euU8VisfqU3cuXhZ6.jpg"
   },
   {
@@ -2280,6 +2274,12 @@
     "poster": "/mXCM7pmUFUGp7QzSmare3RITe6n.jpg"
   },
   {
+    "title": "Jason Goes to Hell: The Final Friday",
+    "year": 1993,
+    "rating": 4.1,
+    "poster": "/Aacq05foqiWdXqetFv02HBvMoJy.jpg"
+  },
+  {
     "title": "Kalifornia",
     "year": 1993,
     "rating": 6.7,
@@ -2336,7 +2336,7 @@
   {
     "title": "Drop Zone",
     "year": 1994,
-    "rating": 5.6,
+    "rating": 5.7,
     "poster": "/2AnguJel4FIm1AUjHLrhi4ztsYU.jpg"
   },
   {
@@ -3198,12 +3198,6 @@
     "poster": "/bLLa74hdq9qsJpcVqLSwm3fKzJn.jpg"
   },
   {
-    "title": "D-Tox",
-    "year": 2002,
-    "rating": 5.4,
-    "poster": "/hfWsyD0h9vhvB5LhHygQjMdBtWa.jpg"
-  },
-  {
     "title": "Lost Souls",
     "year": 2000,
     "rating": 4.8,
@@ -3283,7 +3277,7 @@
   },
   {
     "title": "Cherry Falls",
-    "year": 2000,
+    "year": 1999,
     "rating": 5.3,
     "poster": "/s4oBLopQ0nh70RXyxIWbNjx7Zw6.jpg"
   },
@@ -5900,7 +5894,7 @@
   {
     "title": "The Haunting of Molly Hartley",
     "year": 2008,
-    "rating": 3.9,
+    "rating": 4,
     "poster": "/XSy8BKHIa19yMAt7XyO2s9oIT5.jpg"
   },
   {
@@ -6100,12 +6094,6 @@
     "year": 2021,
     "rating": 1.8,
     "poster": "/zhLVNochctKxITiF96yfEsqtThO.jpg"
-  },
-  {
-    "title": "Freaky",
-    "year": 2020,
-    "rating": 6.4,
-    "poster": "/8xC6QSyxrpm0D5A6iyHNemEWBVe.jpg"
   },
   {
     "title": "Rumble Through the Dark",
@@ -6412,6 +6400,12 @@
     "year": 2008,
     "rating": 5.9,
     "poster": "/vTyc2ahe0qq7BVBlPD3L4zAl7WU.jpg"
+  },
+  {
+    "title": "Texas Chainsaw Massacre",
+    "year": 2022,
+    "rating": 4.7,
+    "poster": "/7sKiGNWFM15WNyY7LYd5vmb3brO.jpg"
   },
   {
     "title": "Ram Setu",
@@ -6730,12 +6724,6 @@
     "year": 2022,
     "rating": 7.3,
     "poster": "/j8szC8OgrejDQjjMKSVXyaAjw3V.jpg"
-  },
-  {
-    "title": "The Cabin in the Woods",
-    "year": 2011,
-    "rating": 7,
-    "poster": "/zZZe5wn0udlhMtdlDjN4NB72R6e.jpg"
   },
   {
     "title": "The Union",
@@ -7726,12 +7714,6 @@
     "year": 2022,
     "rating": 6.5,
     "poster": "/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg"
-  },
-  {
-    "title": "The Last Stand",
-    "year": 2013,
-    "rating": 6.3,
-    "poster": "/3tP4r47v8v6mEj5X5RuG9y8Frbh.jpg"
   },
   {
     "title": "Outcast",
@@ -8892,6 +8874,18 @@
     "poster": "/4R6ojBfyO8fj3WszLE9rog5qR4W.jpg"
   },
   {
+    "title": "Saw X",
+    "year": 2023,
+    "rating": 6.6,
+    "poster": "/u7Lp1Hi8aBS73jv4KRMIv5aK4ax.jpg"
+  },
+  {
+    "title": "A Good Marriage",
+    "year": 2014,
+    "rating": 5.3,
+    "poster": "/8odAiCOM9qwzzGRW69aKfAvK85q.jpg"
+  },
+  {
     "title": "Tehran",
     "year": 2025,
     "rating": 5.7,
@@ -8956,12 +8950,6 @@
     "year": 2012,
     "rating": 7.1,
     "poster": "/wstbZDlyvmsgXRfK7O7HeDrjc0s.jpg"
-  },
-  {
-    "title": "Insidious: Chapter 2",
-    "year": 2013,
-    "rating": 6.6,
-    "poster": "/w5JjiB3O1CLDXbTJe1QpU5RHmlU.jpg"
   },
   {
     "title": "The Mountain Between Us",
@@ -9704,7 +9692,7 @@
   {
     "title": "The Rivals of Amziah King",
     "year": 2025,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg"
   },
   {
@@ -9830,7 +9818,7 @@
   {
     "title": "Whalefall",
     "year": 2026,
-    "rating": 6.6,
+    "rating": 6.4,
     "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
   },
   {
@@ -9976,6 +9964,12 @@
     "year": 2024,
     "rating": 5.6,
     "poster": "/xZqo0yPARmyF8TACVNyaOACkYWG.jpg"
+  },
+  {
+    "title": "Bad Apples",
+    "year": 2025,
+    "rating": 6.7,
+    "poster": "/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg"
   },
   {
     "title": "Opus",
@@ -10452,6 +10446,12 @@
     "poster": "/1TohqCqMbaiuRLJPrPW0vnQP3lE.jpg"
   },
   {
+    "title": "The Taking of Deborah Logan",
+    "year": 2014,
+    "rating": 6,
+    "poster": "/77i7EBUyQKOUiZeYQ5tWDGQb0AI.jpg"
+  },
+  {
     "title": "Jack Reacher: Never Go Back",
     "year": 2016,
     "rating": 6.2,
@@ -10538,7 +10538,7 @@
   {
     "title": "Clayface",
     "year": 2026,
-    "rating": 7.5,
+    "rating": 7.4,
     "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
   },
   {
@@ -10748,7 +10748,7 @@
   {
     "title": "The Social Reckoning",
     "year": 2026,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/7jK6NuxVg1XuEV7UdNa6KO03IgZ.jpg"
   },
   {
@@ -11078,7 +11078,7 @@
   {
     "title": "The Dark Heaven",
     "year": 2026,
-    "rating": 5.7,
+    "rating": 5.6,
     "poster": "/xFr0Q7j2JmOwBJnvImIgTAWBk4U.jpg"
   },
   {

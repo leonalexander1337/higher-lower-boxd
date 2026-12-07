@@ -1904,7 +1904,7 @@
   {
     "title": "The Falcon and the Snowman",
     "year": 1985,
-    "rating": 6.8,
+    "rating": 6.7,
     "poster": "/oDeaorrKpjzYgH1c9ePoJ3x9qvw.jpg"
   },
   {
@@ -2762,7 +2762,7 @@
   {
     "title": "Henry: Portrait of a Serial Killer",
     "year": 1986,
-    "rating": 7,
+    "rating": 6.9,
     "poster": "/diVMzTarVLgjc3jyODyhZMadfwD.jpg"
   },
   {
@@ -6582,6 +6582,12 @@
     "poster": "/zeFGOS1kj0CxuZjGhtK3WlMCYsa.jpg"
   },
   {
+    "title": "Virumandi",
+    "year": 2004,
+    "rating": 8.4,
+    "poster": "/iV24YxRf7JohgzhK7jw9CpSNFaX.jpg"
+  },
+  {
     "title": "The Assassination of Richard Nixon",
     "year": 2004,
     "rating": 6.9,
@@ -7970,7 +7976,7 @@
   {
     "title": "Gangster's Paradise: Jerusalema",
     "year": 2008,
-    "rating": 7.2,
+    "rating": 7.3,
     "poster": "/fVmlqgIyHjEsONDcaFiP8jBdqvU.jpg"
   },
   {
@@ -8424,6 +8430,12 @@
     "poster": "/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg"
   },
   {
+    "title": "The Rental",
+    "year": 2020,
+    "rating": 5.7,
+    "poster": "/3ynPnBXQVT2Y0s19fDIPlWKUlxH.jpg"
+  },
+  {
     "title": "The Little Things",
     "year": 2021,
     "rating": 6.3,
@@ -8768,7 +8780,7 @@
   {
     "title": "Bachchhan Paandey",
     "year": 2022,
-    "rating": 5,
+    "rating": 4.9,
     "poster": "/nuUtbT376pIhgTxJuEVGFx9sBvz.jpg"
   },
   {
@@ -8858,8 +8870,14 @@
   {
     "title": "Malik",
     "year": 2021,
-    "rating": 8,
+    "rating": 7.9,
     "poster": "/kFBvlw5oiHghwqraQNhqpljsg91.jpg"
+  },
+  {
+    "title": "Freaky",
+    "year": 2020,
+    "rating": 6.4,
+    "poster": "/8xC6QSyxrpm0D5A6iyHNemEWBVe.jpg"
   },
   {
     "title": "Golmaal Returns",
@@ -8902,6 +8920,12 @@
     "year": 2021,
     "rating": 3.6,
     "poster": "/fP3VvqUjEBjawxZHL4sYCq2ZdJD.jpg"
+  },
+  {
+    "title": "The Babysitter: Killer Queen",
+    "year": 2020,
+    "rating": 5.8,
+    "poster": "/imy1OoT1xddt2kqw6hhc4v01e8i.jpg"
   },
   {
     "title": "Haseen Dillruba",
@@ -10716,6 +10740,12 @@
     "poster": "/wAkpPm3wcHRqZl8XjUI3Y2chYq2.jpg"
   },
   {
+    "title": "The Last Stand",
+    "year": 2013,
+    "rating": 6.3,
+    "poster": "/3tP4r47v8v6mEj5X5RuG9y8Frbh.jpg"
+  },
+  {
     "title": "Drishyam 2",
     "year": 2022,
     "rating": 8.2,
@@ -10738,6 +10768,12 @@
     "year": 2026,
     "rating": 6.5,
     "poster": "/gRMalasZEzsZi4w2VFuYusfSfqf.jpg"
+  },
+  {
+    "title": "Project Wolf Hunting",
+    "year": 2022,
+    "rating": 6.1,
+    "poster": "/hmeIsFSClo5UBWxBiiCDCnDOYJY.jpg"
   },
   {
     "title": "An Action Hero",
@@ -12000,12 +12036,6 @@
     "poster": "/6yRMyWwjuhKg6IU66uiZIGhaSc8.jpg"
   },
   {
-    "title": "Saw X",
-    "year": 2023,
-    "rating": 6.6,
-    "poster": "/u7Lp1Hi8aBS73jv4KRMIv5aK4ax.jpg"
-  },
-  {
     "title": "A Good Marriage",
     "year": 2014,
     "rating": 5.3,
@@ -12070,6 +12100,12 @@
     "year": 2023,
     "rating": 7.1,
     "poster": "/uBJvbf0g9rcsYElcwZCMYU0Vrj8.jpg"
+  },
+  {
+    "title": "Insidious: Chapter 2",
+    "year": 2013,
+    "rating": 6.6,
+    "poster": "/w5JjiB3O1CLDXbTJe1QpU5RHmlU.jpg"
   },
   {
     "title": "Chor Nikal Ke Bhaga",
@@ -12704,7 +12740,7 @@
   {
     "title": "Gaslight",
     "year": 2023,
-    "rating": 5.8,
+    "rating": 5.7,
     "poster": "/8D3lObq5pv7lH0o5tny908SldKf.jpg"
   },
   {
@@ -12836,7 +12872,7 @@
   {
     "title": "The Rivals of Amziah King",
     "year": 2025,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg"
   },
   {
@@ -13436,7 +13472,7 @@
   {
     "title": "Daayra",
     "year": 2026,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/eAsR8oCZGCOqaxDVt0c0WrRFjrn.jpg"
   },
   {
@@ -13508,7 +13544,7 @@
   {
     "title": "Jailer 2",
     "year": 2026,
-    "rating": 7.7,
+    "rating": 7.6,
     "poster": "/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg"
   },
   {
@@ -13592,7 +13628,7 @@
   {
     "title": "Mirzapur: The Movie",
     "year": 2026,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/tCyTNhOv8NB1iK3U95spJdCaQED.jpg"
   },
   {
@@ -13646,7 +13682,7 @@
   {
     "title": "O.M: Operation Mole",
     "year": 2026,
-    "rating": 8.8,
+    "rating": 8.7,
     "poster": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg"
   },
   {
@@ -14088,6 +14124,12 @@
     "poster": "/d31SGJSaX29ba5ZUbZcesGoDE7I.jpg"
   },
   {
+    "title": "The Babysitter",
+    "year": 2017,
+    "rating": 6.4,
+    "poster": "/uAzKNxGnbK5SL7VF7UeQyZdQLHV.jpg"
+  },
+  {
     "title": "Victoria",
     "year": 2015,
     "rating": 7.5,
@@ -14180,13 +14222,13 @@
   {
     "title": "You Can See Everything",
     "year": 2026,
-    "rating": 8.8,
+    "rating": 8.7,
     "poster": "/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg"
   },
   {
     "title": "The Dark Heaven",
     "year": 2026,
-    "rating": 5.7,
+    "rating": 5.6,
     "poster": "/xFr0Q7j2JmOwBJnvImIgTAWBk4U.jpg"
   },
   {
