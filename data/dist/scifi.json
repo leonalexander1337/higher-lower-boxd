@@ -3362,7 +3362,7 @@
   {
     "title": "Battleship",
     "year": 2012,
-    "rating": 5.8,
+    "rating": 5.9,
     "poster": "/9b0Im7SfedHiajTwzSL9zGyBI7M.jpg"
   },
   {
@@ -3458,7 +3458,7 @@
   {
     "title": "Disclosure Day",
     "year": 2026,
-    "rating": 6.4,
+    "rating": 6.3,
     "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg"
   },
   {
@@ -4194,6 +4194,12 @@
     "poster": "/dNtkysYSyE3FcUGbdkooDckD16Y.jpg"
   },
   {
+    "title": "Alpha",
+    "year": 2026,
+    "rating": 3.7,
+    "poster": "/bPtRt3ajQ0EkyeQ1O6iJwAIi9Py.jpg"
+  },
+  {
     "title": "Coherence",
     "year": 2013,
     "rating": 7.1,
@@ -4282,6 +4288,12 @@
     "year": 2026,
     "rating": 7.2,
     "poster": "/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg"
+  },
+  {
+    "title": "Onslaught",
+    "year": 2026,
+    "rating": 5.4,
+    "poster": "/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg"
   },
   {
     "title": "IO",
@@ -4382,7 +4394,7 @@
   {
     "title": "Clayface",
     "year": 2026,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
   },
   {
@@ -4886,7 +4898,7 @@
   {
     "title": "Come True",
     "year": 2020,
-    "rating": 5.9,
+    "rating": 6,
     "poster": "/hGPGRRz6FTIRed1zestdWrV2Iwd.jpg"
   },
   {
@@ -5072,7 +5084,7 @@
   {
     "title": "Jexi",
     "year": 2019,
-    "rating": 6,
+    "rating": 6.1,
     "poster": "/sizYjc8lAFStRZXtI1uRBDsOTt6.jpg"
   },
   {

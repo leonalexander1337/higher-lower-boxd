@@ -4387,7 +4387,7 @@
   },
   {
     "title": "Heathers",
-    "year": 1989,
+    "year": 1988,
     "rating": 7.1,
     "poster": "/rtzcrwgsuESV2adSDhIuLyQoZmp.jpg"
   },
@@ -4910,7 +4910,7 @@
   {
     "title": "Career Opportunities",
     "year": 1991,
-    "rating": 5.8,
+    "rating": 5.9,
     "poster": "/xi0fBIBDZQqJ8U0hUvwhpxFd4jM.jpg"
   },
   {
@@ -5186,7 +5186,7 @@
   {
     "title": "Taking Care of Business",
     "year": 1990,
-    "rating": 6.5,
+    "rating": 6.4,
     "poster": "/q3yEyOqJ5e3vAjK70qTnBMnmgYy.jpg"
   },
   {
@@ -8196,7 +8196,7 @@
     "poster": "/iGuiFYEYwFkaRPl3FgLJYEm6dWq.jpg"
   },
   {
-    "title": "Edtv",
+    "title": "EDtv",
     "year": 1999,
     "rating": 6.1,
     "poster": "/xnnjoMONNamGU6ZX6acbcxyOKv1.jpg"
@@ -8806,12 +8806,6 @@
     "year": 1999,
     "rating": 6.9,
     "poster": "/88hFUrbqSdcSx7P1nDXVRXpkMoh.jpg"
-  },
-  {
-    "title": "Cat City",
-    "year": 1986,
-    "rating": 8.2,
-    "poster": "/8cPcKE7HEieNJVTft11xRKXFpAv.jpg"
   },
   {
     "title": "The Adventures of Pluto Nash",
@@ -10400,7 +10394,7 @@
   {
     "title": "Son of the Bride",
     "year": 2001,
-    "rating": 7.8,
+    "rating": 7.7,
     "poster": "/zXInKuQ8FW18Ko8CtY9V30qhz1P.jpg"
   },
   {
@@ -12848,7 +12842,7 @@
   {
     "title": "Behind the Mask: The Rise of Leslie Vernon",
     "year": 2006,
-    "rating": 6.7,
+    "rating": 6.6,
     "poster": "/vie8a3z219Zsw81eAsM58B6VFEn.jpg"
   },
   {
@@ -14000,7 +13994,7 @@
   {
     "title": "Deck the Halls",
     "year": 2006,
-    "rating": 5.1,
+    "rating": 5.2,
     "poster": "/smJDzhYGhl6j9OrucsB7IkMNy82.jpg"
   },
   {
@@ -16364,7 +16358,7 @@
   {
     "title": "The Kill Room",
     "year": 2023,
-    "rating": 5.5,
+    "rating": 5.6,
     "poster": "/ciEZWh4fkq394ToQBr91UDUK45O.jpg"
   },
   {
@@ -18500,7 +18494,7 @@
   {
     "title": "Let the Bullets Fly",
     "year": 2010,
-    "rating": 7.3,
+    "rating": 7.4,
     "poster": "/pkwBO3XkQLhgb31vl5ZwmGC5meT.jpg"
   },
   {
@@ -18532,6 +18526,12 @@
     "year": 2023,
     "rating": 5.4,
     "poster": "/wmH3VaUbwwTO3vDJhWT35BOFgb3.jpg"
+  },
+  {
+    "title": "The Day the Earth Blew Up: A Looney Tunes Movie",
+    "year": 2024,
+    "rating": 6.7,
+    "poster": "/s2lB1kaYCdGSnZX5meQCiOR6HfX.jpg"
   },
   {
     "title": "Hope Springs",
@@ -19450,6 +19450,12 @@
     "year": 2012,
     "rating": 5.7,
     "poster": "/6chqhaNb2TwyaMeknbThUzziPWq.jpg"
+  },
+  {
+    "title": "The Man with the Bag",
+    "year": 2026,
+    "rating": 5.6,
+    "poster": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg"
   },
   {
     "title": "Kokowääh",
@@ -20652,7 +20658,7 @@
     "poster": "/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg"
   },
   {
-    "title": "Hit and Run",
+    "title": "Hit & Run",
     "year": 2012,
     "rating": 6.1,
     "poster": "/2n3FTpj2AmucfvgZ5tunZxZ2Jvf.jpg"
@@ -21534,6 +21540,12 @@
     "poster": "/57MFWGHarg9jid7yfDTka4RmcMU.jpg"
   },
   {
+    "title": "Chris Rock: Selective Outrage",
+    "year": 2023,
+    "rating": 6.8,
+    "poster": "/hGTJfBzS8rpNQiitbg6ZnwnD6um.jpg"
+  },
+  {
     "title": "The SpongeBob Movie: Search for SquarePants",
     "year": 2025,
     "rating": 5.7,
@@ -21838,6 +21850,12 @@
     "year": 2015,
     "rating": 4.9,
     "poster": "/kPc80jywR5Nm2KIQjkY5i4VXSx4.jpg"
+  },
+  {
+    "title": "Madden",
+    "year": 2026,
+    "rating": 5.5,
+    "poster": "/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg"
   },
   {
     "title": "Jingle Bell Heist",
@@ -23856,6 +23874,12 @@
     "poster": "/musAGdMpfvxhNvEnxXgmzcjBxWL.jpg"
   },
   {
+    "title": "How to Rob a Bank",
+    "year": 2026,
+    "rating": 6.3,
+    "poster": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg"
+  },
+  {
     "title": "Cars 3",
     "year": 2017,
     "rating": 6.7,
@@ -24104,7 +24128,7 @@
   {
     "title": "Dulhaniya Le Aaeegi",
     "year": 2026,
-    "rating": 6.3,
+    "rating": 6.1,
     "poster": "/dNLoaglvhEYvDGSXnn1mBvE7PVG.jpg"
   },
   {
@@ -24160,6 +24184,12 @@
     "year": 2025,
     "rating": 8.4,
     "poster": "/mq7lwaiQTsl8vC2hsT7RClfrJkQ.jpg"
+  },
+  {
+    "title": "Scene",
+    "year": 2026,
+    "rating": 7.8,
+    "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
   },
   {
     "title": "Tangerine",
@@ -24260,7 +24290,7 @@
   {
     "title": "Jackass: Best and Last",
     "year": 2026,
-    "rating": 6.2,
+    "rating": 6.1,
     "poster": "/tfgccePxnswMqhmtxafliLlcCVR.jpg"
   },
   {
@@ -24446,7 +24476,7 @@
   {
     "title": "Uttar Da Puttar",
     "year": 2026,
-    "rating": 7.6,
+    "rating": 7.4,
     "poster": "/gRx4Bc6GTwi8L3vq29bnciEuRgL.jpg"
   },
   {
@@ -24470,7 +24500,7 @@
   {
     "title": "The Peanut Butter Falcon",
     "year": 2019,
-    "rating": 7.6,
+    "rating": 7.5,
     "poster": "/qyQcRGvdW3VtxHR4fSDgPOePEip.jpg"
   },
   {
@@ -24608,7 +24638,7 @@
   {
     "title": "You Can See Everything",
     "year": 2026,
-    "rating": 8.7,
+    "rating": 8.6,
     "poster": "/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg"
   },
   {
@@ -25192,6 +25222,12 @@
     "year": 2020,
     "rating": 6.4,
     "poster": "/bJLCPROp9bmNndurwZpVnOioVpB.jpg"
+  },
+  {
+    "title": "303",
+    "year": 2018,
+    "rating": 7.5,
+    "poster": "/4GzC8xdGojbSabzsi2tm1TqEU8R.jpg"
   },
   {
     "title": "Judwaa 2",
@@ -26742,6 +26778,12 @@
     "poster": "/6eOFH9Ib9ZMDf5W7gczM9rUNk0v.jpg"
   },
   {
+    "title": "Hannah Gadsby: Nanette",
+    "year": 2018,
+    "rating": 8.1,
+    "poster": "/xyDapdXEqic7pkLFvvvEW5dI3or.jpg"
+  },
+  {
     "title": "Good Newwz",
     "year": 2019,
     "rating": 6.8,
@@ -27092,7 +27134,7 @@
   {
     "title": "Jexi",
     "year": 2019,
-    "rating": 6,
+    "rating": 6.1,
     "poster": "/sizYjc8lAFStRZXtI1uRBDsOTt6.jpg"
   },
   {

@@ -504,6 +504,12 @@
     "poster": "/u1kjLTUqmqjDMlRxcwCqWagjf6r.jpg"
   },
   {
+    "title": "The Great Ziegfeld",
+    "year": 1936,
+    "rating": 6.6,
+    "poster": "/rhF6vYFVCaPCs7CgDqg3n4mNod3.jpg"
+  },
+  {
     "title": "Modern Times",
     "year": 1936,
     "rating": 8.5,
@@ -4502,7 +4508,7 @@
   {
     "title": "The Ipcress File",
     "year": 1965,
-    "rating": 7.1,
+    "rating": 7.2,
     "poster": "/iCNRK7NVhBvNpiyMRmCpTBFNoLO.jpg"
   },
   {
@@ -10164,6 +10170,12 @@
     "poster": "/jgCsLhIRLKlvUy1p1iImCi0nPnX.jpg"
   },
   {
+    "title": "Crimes of Passion",
+    "year": 1984,
+    "rating": 6.4,
+    "poster": "/tstF6JMrZe75AdEAoPejwPrDfMA.jpg"
+  },
+  {
     "title": "Dreamscape",
     "year": 1984,
     "rating": 6.3,
@@ -10184,7 +10196,7 @@
   {
     "title": "The Falcon and the Snowman",
     "year": 1985,
-    "rating": 6.7,
+    "rating": 6.8,
     "poster": "/oDeaorrKpjzYgH1c9ePoJ3x9qvw.jpg"
   },
   {
@@ -10346,7 +10358,7 @@
   {
     "title": "Paris, Texas",
     "year": 1984,
-    "rating": 8.1,
+    "rating": 8,
     "poster": "/sP27Qm4THyRZyHjHYMfIDtJP6YE.jpg"
   },
   {
@@ -13441,7 +13453,7 @@
   },
   {
     "title": "Heathers",
-    "year": 1989,
+    "year": 1988,
     "rating": 7.1,
     "poster": "/rtzcrwgsuESV2adSDhIuLyQoZmp.jpg"
   },
@@ -14642,7 +14654,7 @@
   {
     "title": "Career Opportunities",
     "year": 1991,
-    "rating": 5.8,
+    "rating": 5.9,
     "poster": "/xi0fBIBDZQqJ8U0hUvwhpxFd4jM.jpg"
   },
   {
@@ -15212,7 +15224,7 @@
   {
     "title": "Taking Care of Business",
     "year": 1990,
-    "rating": 6.5,
+    "rating": 6.4,
     "poster": "/q3yEyOqJ5e3vAjK70qTnBMnmgYy.jpg"
   },
   {
@@ -21314,7 +21326,7 @@
   {
     "title": "In Dreams",
     "year": 1999,
-    "rating": 5.4,
+    "rating": 5.5,
     "poster": "/q3Q00fCgeZGjAYaiwbfTMuIrUb0.jpg"
   },
   {
@@ -21380,7 +21392,7 @@
   {
     "title": "Mercury Rising",
     "year": 1998,
-    "rating": 6.1,
+    "rating": 6.2,
     "poster": "/60AAso6I2TzQCy2SjqtzPni8csA.jpg"
   },
   {
@@ -22044,7 +22056,7 @@
     "poster": "/iGuiFYEYwFkaRPl3FgLJYEm6dWq.jpg"
   },
   {
-    "title": "Edtv",
+    "title": "EDtv",
     "year": 1999,
     "rating": 6.1,
     "poster": "/xnnjoMONNamGU6ZX6acbcxyOKv1.jpg"
@@ -25046,7 +25058,7 @@
   {
     "title": "Water",
     "year": 2005,
-    "rating": 7.7,
+    "rating": 7.6,
     "poster": "/tdg6JKcqjS7szenmabGAbe5RGdN.jpg"
   },
   {
@@ -25256,7 +25268,7 @@
   {
     "title": "Uzumaki",
     "year": 2000,
-    "rating": 6,
+    "rating": 6.1,
     "poster": "/dS5ZG1qgjCIZWO1OvJOhbG46PaL.jpg"
   },
   {
@@ -26912,7 +26924,7 @@
   {
     "title": "Gadar: Ek Prem Katha",
     "year": 2001,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/yItg48ViirZHWmuD15reEyMfr4x.jpg"
   },
   {
@@ -27212,7 +27224,7 @@
   {
     "title": "Son of the Bride",
     "year": 2001,
-    "rating": 7.8,
+    "rating": 7.7,
     "poster": "/zXInKuQ8FW18Ko8CtY9V30qhz1P.jpg"
   },
   {
@@ -27926,7 +27938,7 @@
   {
     "title": "Out of Time",
     "year": 2003,
-    "rating": 6.5,
+    "rating": 6.6,
     "poster": "/zMExJ6RdJQmRMydvozhEBlOLX1m.jpg"
   },
   {
@@ -30662,7 +30674,7 @@
   {
     "title": "A Touch of Spice",
     "year": 2003,
-    "rating": 7.5,
+    "rating": 7.4,
     "poster": "/vtLPf20exDzczcgxeW5pazWEFGi.jpg"
   },
   {
@@ -33332,7 +33344,7 @@
   {
     "title": "Behind the Mask: The Rise of Leslie Vernon",
     "year": 2006,
-    "rating": 6.7,
+    "rating": 6.6,
     "poster": "/vie8a3z219Zsw81eAsM58B6VFEn.jpg"
   },
   {
@@ -36368,7 +36380,7 @@
   {
     "title": "Deck the Halls",
     "year": 2006,
-    "rating": 5.1,
+    "rating": 5.2,
     "poster": "/smJDzhYGhl6j9OrucsB7IkMNy82.jpg"
   },
   {
@@ -38792,7 +38804,7 @@
   {
     "title": "The Song of Sparrows",
     "year": 2008,
-    "rating": 7.9,
+    "rating": 7.8,
     "poster": "/hPevXwgadyU6ce5F4CZY1XRfq3I.jpg"
   },
   {
@@ -40088,7 +40100,7 @@
   {
     "title": "Black Christmas",
     "year": 2019,
-    "rating": 3.5,
+    "rating": 3.6,
     "poster": "/iMBlUzqwpz9ffbeLsYjyHPp8tn8.jpg"
   },
   {
@@ -41378,7 +41390,7 @@
   {
     "title": "My Hero Academia: Heroes Rising",
     "year": 2019,
-    "rating": 7.8,
+    "rating": 7.7,
     "poster": "/kpWsIkfXrnQ1pmR79qAHHq7DPxc.jpg"
   },
   {
@@ -43250,7 +43262,7 @@
   {
     "title": "The Kill Room",
     "year": 2023,
-    "rating": 5.5,
+    "rating": 5.6,
     "poster": "/ciEZWh4fkq394ToQBr91UDUK45O.jpg"
   },
   {
@@ -44726,7 +44738,7 @@
   {
     "title": "A Serbian Film",
     "year": 2010,
-    "rating": 4.9,
+    "rating": 4.8,
     "poster": "/yIQqiw3Az5QYNHLCUoCTtxXH24G.jpg"
   },
   {
@@ -47762,7 +47774,7 @@
   {
     "title": "Battleship",
     "year": 2012,
-    "rating": 5.8,
+    "rating": 5.9,
     "poster": "/9b0Im7SfedHiajTwzSL9zGyBI7M.jpg"
   },
   {
@@ -48050,7 +48062,7 @@
   {
     "title": "Nefarious",
     "year": 2023,
-    "rating": 6.4,
+    "rating": 6.5,
     "poster": "/xwjWUAajQJPj5aik1tounPguZbz.jpg"
   },
   {
@@ -48648,6 +48660,12 @@
     "poster": "/6S7aFB0KQdF7diE6qvdWaG4b4bc.jpg"
   },
   {
+    "title": "Arco",
+    "year": 2025,
+    "rating": 7.2,
+    "poster": "/mWlvHFxTDhq9O5WSOHywa32QIez.jpg"
+  },
+  {
     "title": "The Change-Up",
     "year": 2011,
     "rating": 6.3,
@@ -48872,7 +48890,7 @@
   {
     "title": "Disclosure Day",
     "year": 2026,
-    "rating": 6.4,
+    "rating": 6.3,
     "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg"
   },
   {
@@ -49110,6 +49128,12 @@
     "poster": "/opWu2Qf1g5OfAWP4HdmH4ildwuV.jpg"
   },
   {
+    "title": "Young Hearts",
+    "year": 2024,
+    "rating": 7.8,
+    "poster": "/iGCtYxfuvXfy0BD5m6p7vKuPOxS.jpg"
+  },
+  {
     "title": "The Vatican Tapes",
     "year": 2015,
     "rating": 4.7,
@@ -49196,7 +49220,7 @@
   {
     "title": "The Holy Trinity",
     "year": 2023,
-    "rating": 1.8,
+    "rating": 1.7,
     "poster": "/nLwFzSR1mW6aFMSib7U5VveycxO.jpg"
   },
   {
@@ -49316,7 +49340,7 @@
   {
     "title": "Let the Bullets Fly",
     "year": 2010,
-    "rating": 7.3,
+    "rating": 7.4,
     "poster": "/pkwBO3XkQLhgb31vl5ZwmGC5meT.jpg"
   },
   {
@@ -49396,6 +49420,12 @@
     "year": 2023,
     "rating": 5.4,
     "poster": "/wmH3VaUbwwTO3vDJhWT35BOFgb3.jpg"
+  },
+  {
+    "title": "The Day the Earth Blew Up: A Looney Tunes Movie",
+    "year": 2024,
+    "rating": 6.7,
+    "poster": "/s2lB1kaYCdGSnZX5meQCiOR6HfX.jpg"
   },
   {
     "title": "Significant Other",
@@ -49606,6 +49636,12 @@
     "year": 2012,
     "rating": 5.4,
     "poster": "/43nUqYJMyqS9HbgD9XoKDvaz6AC.jpg"
+  },
+  {
+    "title": "Cairo Conspiracy",
+    "year": 2022,
+    "rating": 6.9,
+    "poster": "/zDRAA4UJWgQnSFxhJuefnwO74v5.jpg"
   },
   {
     "title": "Desperados",
@@ -51784,6 +51820,12 @@
     "year": 2011,
     "rating": 5.2,
     "poster": "/ouQOquRqqaO8sPAziD4BFoNO1Pb.jpg"
+  },
+  {
+    "title": "The Man with the Bag",
+    "year": 2026,
+    "rating": 5.6,
+    "poster": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg"
   },
   {
     "title": "Kokowääh",
@@ -54686,7 +54728,7 @@
   {
     "title": "Lore",
     "year": 2012,
-    "rating": 7,
+    "rating": 7.1,
     "poster": "/1yWoAyREEPDfyVnOgHUVfLVitmZ.jpg"
   },
   {
@@ -54862,6 +54904,12 @@
     "year": 2013,
     "rating": 6.7,
     "poster": "/qhsCEEjT8yOSdFh6pcGHmUGAQiO.jpg"
+  },
+  {
+    "title": "Our House",
+    "year": 2018,
+    "rating": 5.3,
+    "poster": "/u1Qt0HtO4ZYY2qcgM42XUd8xgtA.jpg"
   },
   {
     "title": "Lonely Planet",
@@ -55166,7 +55214,7 @@
   {
     "title": "Wildwood",
     "year": 2026,
-    "rating": 8.6,
+    "rating": 8.5,
     "poster": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
   },
   {
@@ -55500,7 +55548,7 @@
     "poster": "/yyhniD8A7Mv6SOn8oo1Ba2K0mKc.jpg"
   },
   {
-    "title": "Hit and Run",
+    "title": "Hit & Run",
     "year": 2012,
     "rating": 6.1,
     "poster": "/2n3FTpj2AmucfvgZ5tunZxZ2Jvf.jpg"
@@ -57804,6 +57852,12 @@
     "poster": "/mOyZ0UAWaOJartFq2G3Cv0soFtQ.jpg"
   },
   {
+    "title": "Chris Rock: Selective Outrage",
+    "year": 2023,
+    "rating": 6.8,
+    "poster": "/hGTJfBzS8rpNQiitbg6ZnwnD6um.jpg"
+  },
+  {
     "title": "The SpongeBob Movie: Search for SquarePants",
     "year": 2025,
     "rating": 5.7,
@@ -58810,6 +58864,12 @@
     "year": 2019,
     "rating": 6.7,
     "poster": "/a7dVwEBU3vupg3hZQMeyL6ksz0F.jpg"
+  },
+  {
+    "title": "Madden",
+    "year": 2026,
+    "rating": 5.5,
+    "poster": "/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg"
   },
   {
     "title": "Jingle Bell Heist",
@@ -59906,7 +59966,7 @@
   {
     "title": "Drishyam: The Conclusion",
     "year": 2026,
-    "rating": 7.5,
+    "rating": 7.4,
     "poster": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg"
   },
   {
@@ -60146,7 +60206,7 @@
   {
     "title": "Street Fighter",
     "year": 2026,
-    "rating": 5.9,
+    "rating": 5.8,
     "poster": "/ccxdepKqORLwccbzvO4eAGkN0IC.jpg"
   },
   {
@@ -60344,7 +60404,7 @@
   {
     "title": "Maatrubhumi: May War Rest in Peace",
     "year": 2026,
-    "rating": 8.7,
+    "rating": 8.2,
     "poster": "/si4RdbdCGZSy39N2EzN8dabszim.jpg"
   },
   {
@@ -60542,7 +60602,7 @@
   {
     "title": "The Secret Agent",
     "year": 2025,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/rZqolYhxMEe6TZZTjSmFw9crDTD.jpg"
   },
   {
@@ -60638,7 +60698,7 @@
   {
     "title": "Ramayana",
     "year": 2026,
-    "rating": 8.2,
+    "rating": 8.1,
     "poster": "/dPrtk4iNf6T5w8fWfg4uxDDbJSW.jpg"
   },
   {
@@ -60902,7 +60962,7 @@
   {
     "title": "Oficina do Diabo",
     "year": 2025,
-    "rating": 7.9,
+    "rating": 7.8,
     "poster": "/1FLLIBXhSrqtGlmgmKylBeEIOaJ.jpg"
   },
   {
@@ -60986,7 +61046,7 @@
   {
     "title": "Whalefall",
     "year": 2026,
-    "rating": 6.4,
+    "rating": 6.3,
     "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
   },
   {
@@ -61352,7 +61412,7 @@
   {
     "title": "Baramulla",
     "year": 2025,
-    "rating": 7,
+    "rating": 6.9,
     "poster": "/xm5ER19nTk7iuWFaiNRUYe3Zlz.jpg"
   },
   {
@@ -61364,7 +61424,7 @@
   {
     "title": "Smile 2",
     "year": 2024,
-    "rating": 6.7,
+    "rating": 6.6,
     "poster": "/ht8Uv9QPv9y7K0RvUyJIaXOZTfd.jpg"
   },
   {
@@ -62438,7 +62498,7 @@
   {
     "title": "Fall 2: Deadpoint",
     "year": 2026,
-    "rating": 5.3,
+    "rating": 5.2,
     "poster": "/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg"
   },
   {
@@ -62918,7 +62978,7 @@
   {
     "title": "The Paradise",
     "year": 2026,
-    "rating": 5.4,
+    "rating": 5.5,
     "poster": "/smghVMoMWSIFi5dgIz4w1UIcEcY.jpg"
   },
   {
@@ -63148,6 +63208,12 @@
     "year": 2026,
     "rating": 5.5,
     "poster": "/6JU7E8Vv2M11egkctWVOScxWR75.jpg"
+  },
+  {
+    "title": "Onslaught",
+    "year": 2026,
+    "rating": 5.4,
+    "poster": "/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg"
   },
   {
     "title": "The Death of Robin Hood",
@@ -63902,7 +63968,7 @@
   {
     "title": "Solo Leveling: ReAwakening",
     "year": 2024,
-    "rating": 8.6,
+    "rating": 8.7,
     "poster": "/uzHMp5heVLR68kbbUEXFPsmxYsM.jpg"
   },
   {
@@ -64046,7 +64112,7 @@
   {
     "title": "The Taking of Deborah Logan",
     "year": 2014,
-    "rating": 6,
+    "rating": 6.1,
     "poster": "/77i7EBUyQKOUiZeYQ5tWDGQb0AI.jpg"
   },
   {
@@ -64340,7 +64406,7 @@
   {
     "title": "O.M: Operation Mole",
     "year": 2026,
-    "rating": 8.7,
+    "rating": 8.6,
     "poster": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg"
   },
   {
@@ -64514,7 +64580,7 @@
   {
     "title": "Clayface",
     "year": 2026,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
   },
   {
@@ -64932,6 +64998,12 @@
     "poster": "/58g3PjU11nBszOWc836lC8t2Mzi.jpg"
   },
   {
+    "title": "How to Rob a Bank",
+    "year": 2026,
+    "rating": 6.3,
+    "poster": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg"
+  },
+  {
     "title": "Undertone",
     "year": 2025,
     "rating": 5.9,
@@ -65060,7 +65132,7 @@
   {
     "title": "Ajey: The Untold Story of a Yogi",
     "year": 2025,
-    "rating": 5.5,
+    "rating": 5.4,
     "poster": "/dW4rKpAMTYSw9YvBrTX2FaKIQpv.jpg"
   },
   {
@@ -65140,6 +65212,12 @@
     "year": 2016,
     "rating": 5.3,
     "poster": "/agQHIsW5nLbKS5exd79NhUw9uY8.jpg"
+  },
+  {
+    "title": "Don't Say Good Luck",
+    "year": 2026,
+    "rating": 6.8,
+    "poster": "/dgTKahWonzVLeN8Lm22WR2S7D0A.jpg"
   },
   {
     "title": "The Martian",
@@ -65744,7 +65822,7 @@
   {
     "title": "Dulhaniya Le Aaeegi",
     "year": 2026,
-    "rating": 6.3,
+    "rating": 6.1,
     "poster": "/dNLoaglvhEYvDGSXnn1mBvE7PVG.jpg"
   },
   {
@@ -65834,7 +65912,7 @@
   {
     "title": "Puli",
     "year": 2015,
-    "rating": 4.3,
+    "rating": 4.4,
     "poster": "/svgNzSnoZNZoz02QLhgvfDDA11J.jpg"
   },
   {
@@ -65872,6 +65950,12 @@
     "year": 2015,
     "rating": 5.2,
     "poster": "/AgCWjDAoUDAp6IGDlgBGtc7hfG0.jpg"
+  },
+  {
+    "title": "Scene",
+    "year": 2026,
+    "rating": 7.8,
+    "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
   },
   {
     "title": "Dragon Ball Z: Resurrection 'F'",
@@ -66062,7 +66146,7 @@
   {
     "title": "Gondhal",
     "year": 2025,
-    "rating": 8.2,
+    "rating": 8.1,
     "poster": "/hUIXIenoIPPhEUFcfR5PBSLX9oZ.jpg"
   },
   {
@@ -66212,7 +66296,7 @@
   {
     "title": "Jackass: Best and Last",
     "year": 2026,
-    "rating": 6.2,
+    "rating": 6.1,
     "poster": "/tfgccePxnswMqhmtxafliLlcCVR.jpg"
   },
   {
@@ -66230,7 +66314,7 @@
   {
     "title": "Hanuman Ansh",
     "year": 2026,
-    "rating": 8.2,
+    "rating": 8.1,
     "poster": "/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg"
   },
   {
@@ -67034,7 +67118,7 @@
   {
     "title": "Uttar Da Puttar",
     "year": 2026,
-    "rating": 7.6,
+    "rating": 7.4,
     "poster": "/gRx4Bc6GTwi8L3vq29bnciEuRgL.jpg"
   },
   {
@@ -67124,7 +67208,7 @@
   {
     "title": "The Peanut Butter Falcon",
     "year": 2019,
-    "rating": 7.6,
+    "rating": 7.5,
     "poster": "/qyQcRGvdW3VtxHR4fSDgPOePEip.jpg"
   },
   {
@@ -67332,6 +67416,12 @@
     "poster": "/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg"
   },
   {
+    "title": "NAZA",
+    "year": 2026,
+    "rating": 8.4,
+    "poster": "/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg"
+  },
+  {
     "title": "Fifty Shades Freed",
     "year": 2018,
     "rating": 4.6,
@@ -67466,7 +67556,7 @@
   {
     "title": "You Can See Everything",
     "year": 2026,
-    "rating": 8.7,
+    "rating": 8.6,
     "poster": "/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg"
   },
   {
@@ -69484,6 +69574,12 @@
     "year": 2016,
     "rating": 7.7,
     "poster": "/xwQVkRJGCH59jGNPR78Aw8wzyZg.jpg"
+  },
+  {
+    "title": "303",
+    "year": 2018,
+    "rating": 7.5,
+    "poster": "/4GzC8xdGojbSabzsi2tm1TqEU8R.jpg"
   },
   {
     "title": "Judwaa 2",
@@ -72320,7 +72416,7 @@
   {
     "title": "Starfish",
     "year": 2023,
-    "rating": 4.3,
+    "rating": 4.2,
     "poster": "/u40Z9wxSeQR5e7QVHkLVJ2TOBPS.jpg"
   },
   {
@@ -72500,7 +72596,7 @@
   {
     "title": "Come True",
     "year": 2020,
-    "rating": 5.9,
+    "rating": 6,
     "poster": "/hGPGRRz6FTIRed1zestdWrV2Iwd.jpg"
   },
   {
@@ -73268,7 +73364,7 @@
   {
     "title": "Heart of the Beast",
     "year": 2026,
-    "rating": 7.1,
+    "rating": 7,
     "poster": "/1ApfSA8JTqeha3GTFEY8syV4auq.jpg"
   },
   {
@@ -74706,6 +74802,12 @@
     "poster": "/3eg0kGC2Xh0vhydJHO37Sp4cmMt.jpg"
   },
   {
+    "title": "Hannah Gadsby: Nanette",
+    "year": 2018,
+    "rating": 8.1,
+    "poster": "/xyDapdXEqic7pkLFvvvEW5dI3or.jpg"
+  },
+  {
     "title": "12 Mighty Orphans",
     "year": 2021,
     "rating": 6.9,
@@ -75806,7 +75908,7 @@
   {
     "title": "Jexi",
     "year": 2019,
-    "rating": 6,
+    "rating": 6.1,
     "poster": "/sizYjc8lAFStRZXtI1uRBDsOTt6.jpg"
   },
   {

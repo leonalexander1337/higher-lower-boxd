@@ -404,7 +404,7 @@
   {
     "title": "The Ipcress File",
     "year": 1965,
-    "rating": 7.1,
+    "rating": 7.2,
     "poster": "/iCNRK7NVhBvNpiyMRmCpTBFNoLO.jpg"
   },
   {
@@ -1396,6 +1396,12 @@
     "year": 1984,
     "rating": 5.6,
     "poster": "/jJTrFHu3rjAgP1lryKGEsC9hqyM.jpg"
+  },
+  {
+    "title": "Crimes of Passion",
+    "year": 1984,
+    "rating": 6.4,
+    "poster": "/tstF6JMrZe75AdEAoPejwPrDfMA.jpg"
   },
   {
     "title": "The Element of Crime",
@@ -4670,7 +4676,7 @@
   {
     "title": "Behind the Mask: The Rise of Leslie Vernon",
     "year": 2006,
-    "rating": 6.7,
+    "rating": 6.6,
     "poster": "/vie8a3z219Zsw81eAsM58B6VFEn.jpg"
   },
   {
@@ -5906,7 +5912,7 @@
   {
     "title": "Black Christmas",
     "year": 2019,
-    "rating": 3.5,
+    "rating": 3.6,
     "poster": "/iMBlUzqwpz9ffbeLsYjyHPp8tn8.jpg"
   },
   {
@@ -6506,7 +6512,7 @@
   {
     "title": "The Kill Room",
     "year": 2023,
-    "rating": 5.5,
+    "rating": 5.6,
     "poster": "/ciEZWh4fkq394ToQBr91UDUK45O.jpg"
   },
   {
@@ -6776,7 +6782,7 @@
   {
     "title": "A Serbian Film",
     "year": 2010,
-    "rating": 4.9,
+    "rating": 4.8,
     "poster": "/yIQqiw3Az5QYNHLCUoCTtxXH24G.jpg"
   },
   {
@@ -7704,6 +7710,12 @@
     "poster": "/6pJseCfsd90nA26Jz1HTSuyRzGz.jpg"
   },
   {
+    "title": "Cairo Conspiracy",
+    "year": 2022,
+    "rating": 6.9,
+    "poster": "/zDRAA4UJWgQnSFxhJuefnwO74v5.jpg"
+  },
+  {
     "title": "Premium Rush",
     "year": 2012,
     "rating": 6.5,
@@ -7906,6 +7918,12 @@
     "year": 2011,
     "rating": 5.9,
     "poster": "/Akx1Po4ZLetOWfYJhQf75tbhTtK.jpg"
+  },
+  {
+    "title": "When Evil Lurks",
+    "year": 2023,
+    "rating": 6.9,
+    "poster": "/iQ7G9LhP7NRRIUM4Vlai3eOxBAc.jpg"
   },
   {
     "title": "Fair Play",
@@ -8754,12 +8772,6 @@
     "poster": "/vs7xGGYZltIZuLTcCgDp73tTJYn.jpg"
   },
   {
-    "title": "The Wrath of Becky",
-    "year": 2023,
-    "rating": 6.2,
-    "poster": "/k9NeWFZCC7XKDdh9HK8cZBqZmHD.jpg"
-  },
-  {
     "title": "Hours",
     "year": 2013,
     "rating": 6.3,
@@ -8806,12 +8818,6 @@
     "year": 2015,
     "rating": 4.7,
     "poster": "/7liOzGi6DNESPv5gFC7g6mpqBSK.jpg"
-  },
-  {
-    "title": "The Dog Stars",
-    "year": 2026,
-    "rating": 6.2,
-    "poster": "/5O616X9vmRzQdB68PHzBewPittd.jpg"
   },
   {
     "title": "Paradise",
@@ -9792,12 +9798,6 @@
     "poster": "/38jB3gR4LxrJyIaHCgQQsdJa2YW.jpg"
   },
   {
-    "title": "Alpha",
-    "year": 2026,
-    "rating": 3.7,
-    "poster": "/bPtRt3ajQ0EkyeQ1O6iJwAIi9Py.jpg"
-  },
-  {
     "title": "White God",
     "year": 2014,
     "rating": 6.8,
@@ -9818,7 +9818,7 @@
   {
     "title": "Whalefall",
     "year": 2026,
-    "rating": 6.4,
+    "rating": 6.3,
     "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
   },
   {
@@ -9902,7 +9902,7 @@
   {
     "title": "Smile 2",
     "year": 2024,
-    "rating": 6.7,
+    "rating": 6.6,
     "poster": "/ht8Uv9QPv9y7K0RvUyJIaXOZTfd.jpg"
   },
   {
@@ -10070,7 +10070,7 @@
   {
     "title": "Fall 2: Deadpoint",
     "year": 2026,
-    "rating": 5.3,
+    "rating": 5.2,
     "poster": "/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg"
   },
   {
@@ -10448,7 +10448,7 @@
   {
     "title": "The Taking of Deborah Logan",
     "year": 2014,
-    "rating": 6,
+    "rating": 6.1,
     "poster": "/77i7EBUyQKOUiZeYQ5tWDGQb0AI.jpg"
   },
   {
@@ -10538,7 +10538,7 @@
   {
     "title": "Clayface",
     "year": 2026,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
   },
   {
@@ -11010,12 +11010,6 @@
     "poster": "/paZNRffT3kUckuRFKbeDBuX1YcZ.jpg"
   },
   {
-    "title": "How to Make a Killing",
-    "year": 2026,
-    "rating": 6.4,
-    "poster": "/vxMeKC7o5Gi8IHMi6lUgsdprTqv.jpg"
-  },
-  {
     "title": "Tau",
     "year": 2018,
     "rating": 5.8,
@@ -11434,6 +11428,12 @@
     "year": 2017,
     "rating": 6.3,
     "poster": "/whkT53Sv2vKAUiknQ13pqcWaPXB.jpg"
+  },
+  {
+    "title": "Intrusion",
+    "year": 2021,
+    "rating": 5.3,
+    "poster": "/o6ozTBflWXlBje0uxJv4m6s4HTq.jpg"
   },
   {
     "title": "Pink",
@@ -12014,7 +12014,7 @@
   {
     "title": "Starfish",
     "year": 2023,
-    "rating": 4.3,
+    "rating": 4.2,
     "poster": "/u40Z9wxSeQR5e7QVHkLVJ2TOBPS.jpg"
   },
   {
