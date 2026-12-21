@@ -2558,7 +2558,7 @@
   {
     "title": "12 Monkeys",
     "year": 1995,
-    "rating": 8,
+    "rating": 7.9,
     "poster": "/gt3iyguaCIw8DpQZI1LIN5TohM2.jpg"
   },
   {
@@ -4376,7 +4376,7 @@
   {
     "title": "House of Wax",
     "year": 2005,
-    "rating": 5.5,
+    "rating": 5.6,
     "poster": "/aCLSgw1DaqkRvosYc3YUttBTtpT.jpg"
   },
   {
@@ -4954,12 +4954,6 @@
     "year": 2007,
     "rating": 6.6,
     "poster": "/hZ4p0MvSUWnCCL0IUn47UXTVPCs.jpg"
-  },
-  {
-    "title": "The Dark Knight",
-    "year": 2008,
-    "rating": 9.1,
-    "poster": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
   },
   {
     "title": "World Trade Center",
@@ -5828,7 +5822,7 @@
   {
     "title": "Chehre",
     "year": 2021,
-    "rating": 6.2,
+    "rating": 6.1,
     "poster": "/egpv58u11MxepnNwXtzdMOagRdg.jpg"
   },
   {
@@ -6512,7 +6506,7 @@
   {
     "title": "The Kill Room",
     "year": 2023,
-    "rating": 5.6,
+    "rating": 5.5,
     "poster": "/ciEZWh4fkq394ToQBr91UDUK45O.jpg"
   },
   {
@@ -6816,12 +6810,6 @@
     "poster": "/2gBM8c36HIwn4vc2UuMeliqiCKY.jpg"
   },
   {
-    "title": "The Invitation",
-    "year": 2022,
-    "rating": 5.3,
-    "poster": "/jcTq6gIskCsHlKDvCKKouEfiU66.jpg"
-  },
-  {
     "title": "Evil Dead",
     "year": 2013,
     "rating": 6.5,
@@ -7018,12 +7006,6 @@
     "year": 2011,
     "rating": 7,
     "poster": "/e0dZ7TapGY9HtJ9xk1TUHPEOccl.jpg"
-  },
-  {
-    "title": "The Dark Knight Rises",
-    "year": 2012,
-    "rating": 8.4,
-    "poster": "/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg"
   },
   {
     "title": "72 Hoorain",
@@ -7536,6 +7518,12 @@
     "poster": "/jN0uuc8U6M3sTg9zEaliJV60Stf.jpg"
   },
   {
+    "title": "Late Night with the Devil",
+    "year": 2023,
+    "rating": 7,
+    "poster": "/mu8LRWT9GHkfiyHm7kgxT6YNvMW.jpg"
+  },
+  {
     "title": "Shelby Oaks",
     "year": 2024,
     "rating": 5.3,
@@ -7592,7 +7580,7 @@
   {
     "title": "Unpaarvayil",
     "year": 2025,
-    "rating": 9,
+    "rating": 8.9,
     "poster": "/3eMbzqxiq4P0KrdQSov2G9x6wyc.jpg"
   },
   {
@@ -7760,7 +7748,7 @@
   {
     "title": "Ra.One",
     "year": 2011,
-    "rating": 5,
+    "rating": 5.1,
     "poster": "/qwC3rbgCI0frJpRxVm74Ak3ktpU.jpg"
   },
   {
@@ -9524,7 +9512,7 @@
   {
     "title": "The Order",
     "year": 2024,
-    "rating": 6.8,
+    "rating": 6.7,
     "poster": "/r3BPhDb45sy87kNV41Q1TwCL6BS.jpg"
   },
   {
@@ -9960,6 +9948,12 @@
     "poster": "/myZQ4WocOQQCXNGVJkHeeJ1jTEj.jpg"
   },
   {
+    "title": "Pindam",
+    "year": 2023,
+    "rating": 6.4,
+    "poster": "/e4BfbmGq4h8oq8u6vZ5teSTlPb3.jpg"
+  },
+  {
     "title": "We Bury the Dead",
     "year": 2024,
     "rating": 5.6,
@@ -10070,7 +10064,7 @@
   {
     "title": "Fall 2: Deadpoint",
     "year": 2026,
-    "rating": 5.2,
+    "rating": 5.3,
     "poster": "/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg"
   },
   {
@@ -10580,7 +10574,7 @@
   {
     "title": "Fjord",
     "year": 2026,
-    "rating": 7.5,
+    "rating": 7.4,
     "poster": "/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg"
   },
   {
@@ -11672,7 +11666,7 @@
   {
     "title": "Kill Bill: The Whole Bloody Affair",
     "year": 2004,
-    "rating": 8.7,
+    "rating": 8.6,
     "poster": "/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg"
   },
   {

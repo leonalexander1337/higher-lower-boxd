@@ -1182,6 +1182,12 @@
     "poster": "/aojHngnnK0kTYjvCwtlfAj8xf4B.jpg"
   },
   {
+    "title": "Shadows of Forgotten Ancestors",
+    "year": 1965,
+    "rating": 7.8,
+    "poster": "/9oSZTeejmx80tIBVSqYzJpFhjkI.jpg"
+  },
+  {
     "title": "Viva Las Vegas",
     "year": 1964,
     "rating": 6.4,
@@ -1414,6 +1420,12 @@
     "year": 1970,
     "rating": 7.4,
     "poster": "/g5NAbtEK5bEAkBdXq6YM7a7tkZO.jpg"
+  },
+  {
+    "title": "Women in Love",
+    "year": 1969,
+    "rating": 7.1,
+    "poster": "/uHfThxdQC99LLoe2jKZ1u3vIge2.jpg"
   },
   {
     "title": "Harold and Maude",
@@ -2380,6 +2392,12 @@
     "year": 1988,
     "rating": 8.5,
     "poster": "/9JhfVOveaY00o8njQu2Xrp4YWud.jpg"
+  },
+  {
+    "title": "Punchline",
+    "year": 1988,
+    "rating": 5.9,
+    "poster": "/dgbLnnEJIGldXOMt6OWy3X1l0AC.jpg"
   },
   {
     "title": "Qayamat Se Qayamat Tak",
@@ -4598,7 +4616,7 @@
   {
     "title": "Intacto",
     "year": 2001,
-    "rating": 6.8,
+    "rating": 6.7,
     "poster": "/gAe6KmVojjHLmdhPZhYDMTmaiM1.jpg"
   },
   {
@@ -4612,12 +4630,6 @@
     "year": 2001,
     "rating": 6.7,
     "poster": "/3biEHZSBSYqSkawU2sQyNbLcjgE.jpg"
-  },
-  {
-    "title": "Kaho Naa... Pyaar Hai",
-    "year": 2000,
-    "rating": 6.9,
-    "poster": "/alALytPcaZyQkzOjnRgHMSRv8fq.jpg"
   },
   {
     "title": "Summer Catch",
@@ -5036,7 +5048,7 @@
   {
     "title": "The Importance of Being Earnest",
     "year": 2002,
-    "rating": 6.8,
+    "rating": 6.7,
     "poster": "/87r4e4pL4STfpdjtqNZxlyjvcMd.jpg"
   },
   {
@@ -6458,7 +6470,7 @@
   {
     "title": "The Break-Up",
     "year": 2006,
-    "rating": 5.8,
+    "rating": 5.9,
     "poster": "/ghCLIPRZNAndBoIZJ8f7lN5Mlly.jpg"
   },
   {
@@ -7406,7 +7418,7 @@
   {
     "title": "Fame",
     "year": 2009,
-    "rating": 5,
+    "rating": 5.1,
     "poster": "/8IsNOp075DktqwraN4OHUBhjGrD.jpg"
   },
   {
@@ -8266,6 +8278,12 @@
     "year": 2011,
     "rating": 5.7,
     "poster": "/zpIY4qUSX91J9XpPgr0hFrk1eKr.jpg"
+  },
+  {
+    "title": "The Invitation",
+    "year": 2022,
+    "rating": 5.3,
+    "poster": "/jcTq6gIskCsHlKDvCKKouEfiU66.jpg"
   },
   {
     "title": "Josee, the Tiger and the Fish",
@@ -9284,7 +9302,7 @@
   {
     "title": "Something from Tiffany's",
     "year": 2022,
-    "rating": 6.3,
+    "rating": 6.2,
     "poster": "/hzQV66zQHqWKRjLVphISNOqadIp.jpg"
   },
   {
@@ -9872,7 +9890,7 @@
   {
     "title": "Lore",
     "year": 2012,
-    "rating": 7.1,
+    "rating": 7,
     "poster": "/1yWoAyREEPDfyVnOgHUVfLVitmZ.jpg"
   },
   {
@@ -11364,6 +11382,12 @@
     "poster": "/7Y9ILV1unpW9mLpGcqyGQU72LUy.jpg"
   },
   {
+    "title": "In a Holidaze",
+    "year": 2026,
+    "rating": 5.6,
+    "poster": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+  },
+  {
     "title": "Maggie's Plan",
     "year": 2015,
     "rating": 6.2,
@@ -11396,7 +11420,7 @@
   {
     "title": "Cocktail 2",
     "year": 2026,
-    "rating": 6.4,
+    "rating": 6.3,
     "poster": "/oIQmtByV1LtEQSwM4EpdLTyoSlM.jpg"
   },
   {
@@ -11420,7 +11444,7 @@
   {
     "title": "La bola negra",
     "year": 2026,
-    "rating": 8.1,
+    "rating": 8,
     "poster": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg"
   },
   {
@@ -11434,12 +11458,6 @@
     "year": 2026,
     "rating": 7.1,
     "poster": "/mLsvCffzpxxDwC7yVLJSLLjgzoq.jpg"
-  },
-  {
-    "title": "Prem Ratan Dhan Payo",
-    "year": 2015,
-    "rating": 4.5,
-    "poster": "/pCxT9c2E0YhzxsSkweVW2ELO3mS.jpg"
   },
   {
     "title": "Awarapan 2",
@@ -11614,6 +11632,12 @@
     "year": 2017,
     "rating": 6.4,
     "poster": "/lRBl9mfvUbZeaAyXoP09XwPOo0W.jpg"
+  },
+  {
+    "title": "Clashing Through the Snow",
+    "year": 2026,
+    "rating": 5.7,
+    "poster": "/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg"
   },
   {
     "title": "The Handmaiden",
@@ -12782,7 +12806,7 @@
   {
     "title": "Jexi",
     "year": 2019,
-    "rating": 6.1,
+    "rating": 6,
     "poster": "/sizYjc8lAFStRZXtI1uRBDsOTt6.jpg"
   },
   {

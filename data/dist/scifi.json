@@ -1250,7 +1250,7 @@
   {
     "title": "Freejack",
     "year": 1992,
-    "rating": 5.4,
+    "rating": 5.5,
     "poster": "/lSN8lIX90Az0t1qvIXC4MlCvd9a.jpg"
   },
   {
@@ -1388,7 +1388,7 @@
   {
     "title": "12 Monkeys",
     "year": 1995,
-    "rating": 8,
+    "rating": 7.9,
     "poster": "/gt3iyguaCIw8DpQZI1LIN5TohM2.jpg"
   },
   {
@@ -3078,12 +3078,6 @@
     "poster": "/6oxJ75L6rB88TeSspcnPA7JqjWw.jpg"
   },
   {
-    "title": "Zack Snyder's Justice League",
-    "year": 2021,
-    "rating": 7.9,
-    "poster": "/tnAuB8q5vv7Ax9UAEje5Xi4BXik.jpg"
-  },
-  {
     "title": "This Is the End",
     "year": 2013,
     "rating": 6.6,
@@ -3176,7 +3170,7 @@
   {
     "title": "War of the Worlds",
     "year": 2025,
-    "rating": 2.5,
+    "rating": 2.4,
     "poster": "/yvirUYrva23IudARHn3mMGVxWqM.jpg"
   },
   {
@@ -3194,7 +3188,7 @@
   {
     "title": "Ganapath",
     "year": 2023,
-    "rating": 2.6,
+    "rating": 2.5,
     "poster": "/z5kngie7G0bR9CL3tcWhZLwIpIc.jpg"
   },
   {
@@ -3208,12 +3202,6 @@
     "year": 2015,
     "rating": 6.3,
     "poster": "/oZRVDpNtmHk8M1VYy1aeOWUXgbC.jpg"
-  },
-  {
-    "title": "A Quiet Place: Day One",
-    "year": 2024,
-    "rating": 6.2,
-    "poster": "/hU42CRk14JuPEdqZG3AWmagiPAP.jpg"
   },
   {
     "title": "Dredd",
@@ -3512,7 +3500,7 @@
   {
     "title": "Ra.One",
     "year": 2011,
-    "rating": 5,
+    "rating": 5.1,
     "poster": "/qwC3rbgCI0frJpRxVm74Ak3ktpU.jpg"
   },
   {
@@ -3916,6 +3904,12 @@
     "year": 2015,
     "rating": 6.3,
     "poster": "/mPuaHaczkoJDzlYD9GyXiDjMXig.jpg"
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "year": 2026,
+    "rating": 6.8,
+    "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
   },
   {
     "title": "Self/less",
@@ -4898,7 +4892,7 @@
   {
     "title": "Come True",
     "year": 2020,
-    "rating": 6,
+    "rating": 5.9,
     "poster": "/hGPGRRz6FTIRed1zestdWrV2Iwd.jpg"
   },
   {
@@ -5084,7 +5078,7 @@
   {
     "title": "Jexi",
     "year": 2019,
-    "rating": 6.1,
+    "rating": 6,
     "poster": "/sizYjc8lAFStRZXtI1uRBDsOTt6.jpg"
   },
   {

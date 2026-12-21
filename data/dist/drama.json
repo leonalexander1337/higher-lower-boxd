@@ -608,7 +608,7 @@
   {
     "title": "Sergeant York",
     "year": 1941,
-    "rating": 7.7,
+    "rating": 7.6,
     "poster": "/54LTgyRHSixyeeFhLtCFj0SMAQ3.jpg"
   },
   {
@@ -1298,7 +1298,7 @@
   {
     "title": "White Heat",
     "year": 1949,
-    "rating": 8.1,
+    "rating": 8,
     "poster": "/v7cPOHKKZI9qChi7HDUxNIhEcLR.jpg"
   },
   {
@@ -1460,7 +1460,7 @@
   {
     "title": "A Christmas Carol",
     "year": 1951,
-    "rating": 8.1,
+    "rating": 8,
     "poster": "/sxLRt2u5xgUgkrIAPyE0KiiSVnX.jpg"
   },
   {
@@ -3126,6 +3126,12 @@
     "poster": "/xiBr3bIT2xpbuIKo5bLK7ebP4O1.jpg"
   },
   {
+    "title": "Shadows of Forgotten Ancestors",
+    "year": 1965,
+    "rating": 7.8,
+    "poster": "/9oSZTeejmx80tIBVSqYzJpFhjkI.jpg"
+  },
+  {
     "title": "The Last Man on Earth",
     "year": 1964,
     "rating": 6.7,
@@ -4042,6 +4048,12 @@
     "year": 1970,
     "rating": 7.3,
     "poster": "/zd4SV3qs5Xg7Yl8kqshU2fxTT0D.jpg"
+  },
+  {
+    "title": "Women in Love",
+    "year": 1969,
+    "rating": 7.1,
+    "poster": "/uHfThxdQC99LLoe2jKZ1u3vIge2.jpg"
   },
   {
     "title": "Zabriskie Point",
@@ -7626,6 +7638,12 @@
     "poster": "/zeEa3jVkLE8C0KjOiiKqMbhHgaL.jpg"
   },
   {
+    "title": "Punchline",
+    "year": 1988,
+    "rating": 5.9,
+    "poster": "/dgbLnnEJIGldXOMt6OWy3X1l0AC.jpg"
+  },
+  {
     "title": "Qayamat Se Qayamat Tak",
     "year": 1988,
     "rating": 7.4,
@@ -8918,7 +8936,7 @@
   {
     "title": "Man Bites Dog",
     "year": 1992,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/uRVI98a6MxdLkpsXM8LqIM9W7XZ.jpg"
   },
   {
@@ -14162,7 +14180,7 @@
   {
     "title": "Intacto",
     "year": 2001,
-    "rating": 6.8,
+    "rating": 6.7,
     "poster": "/gAe6KmVojjHLmdhPZhYDMTmaiM1.jpg"
   },
   {
@@ -14248,6 +14266,12 @@
     "year": 2002,
     "rating": 5.5,
     "poster": "/rALb2pU8QQGIlYdHezB2F5kwecI.jpg"
+  },
+  {
+    "title": "Kaho Naa... Pyaar Hai",
+    "year": 2000,
+    "rating": 6.9,
+    "poster": "/alALytPcaZyQkzOjnRgHMSRv8fq.jpg"
   },
   {
     "title": "Novocaine",
@@ -15194,7 +15218,7 @@
   {
     "title": "The Importance of Being Earnest",
     "year": 2002,
-    "rating": 6.8,
+    "rating": 6.7,
     "poster": "/87r4e4pL4STfpdjtqNZxlyjvcMd.jpg"
   },
   {
@@ -17200,6 +17224,12 @@
     "year": 2004,
     "rating": 6.8,
     "poster": "/oVBMJQKHVTbXM8vEph3RhS4mKgr.jpg"
+  },
+  {
+    "title": "Batman Begins",
+    "year": 2005,
+    "rating": 8.2,
+    "poster": "/sPX89Td70IDDjVr85jdSBb4rWGr.jpg"
   },
   {
     "title": "The Chorus",
@@ -19316,7 +19346,7 @@
   {
     "title": "The Break-Up",
     "year": 2006,
-    "rating": 5.8,
+    "rating": 5.9,
     "poster": "/ghCLIPRZNAndBoIZJ8f7lN5Mlly.jpg"
   },
   {
@@ -19726,6 +19756,12 @@
     "year": 2005,
     "rating": 7.2,
     "poster": "/r3ebTJFcDZ35GaKcuUQQe243z4f.jpg"
+  },
+  {
+    "title": "The Dark Knight",
+    "year": 2008,
+    "rating": 9.1,
+    "poster": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
   },
   {
     "title": "The Astronaut Farmer",
@@ -22124,7 +22160,7 @@
   {
     "title": "Fame",
     "year": 2009,
-    "rating": 5,
+    "rating": 5.1,
     "poster": "/8IsNOp075DktqwraN4OHUBhjGrD.jpg"
   },
   {
@@ -22460,7 +22496,7 @@
   {
     "title": "Chehre",
     "year": 2021,
-    "rating": 6.2,
+    "rating": 6.1,
     "poster": "/egpv58u11MxepnNwXtzdMOagRdg.jpg"
   },
   {
@@ -23042,7 +23078,7 @@
   {
     "title": "Ink",
     "year": 2009,
-    "rating": 6.8,
+    "rating": 6.7,
     "poster": "/9vYyX7c8gZtxuqd6SiRukRb4gRd.jpg"
   },
   {
@@ -23102,7 +23138,7 @@
   {
     "title": "Shinjuku Incident",
     "year": 2009,
-    "rating": 6.9,
+    "rating": 6.8,
     "poster": "/8zWliijoTsk3kUdUJpbjqWgV617.jpg"
   },
   {
@@ -24506,7 +24542,7 @@
   {
     "title": "The Chaser",
     "year": 2008,
-    "rating": 7.8,
+    "rating": 7.7,
     "poster": "/hy49xJiKN1nakkN1ZmKuOf6vQYR.jpg"
   },
   {
@@ -26036,7 +26072,7 @@
   {
     "title": "Ganapath",
     "year": 2023,
-    "rating": 2.6,
+    "rating": 2.5,
     "poster": "/z5kngie7G0bR9CL3tcWhZLwIpIc.jpg"
   },
   {
@@ -26212,6 +26248,12 @@
     "year": 2010,
     "rating": 7.3,
     "poster": "/1iEv7Nv2n8qtlb6AThU4aqJuDR4.jpg"
+  },
+  {
+    "title": "The Dark Knight Rises",
+    "year": 2012,
+    "rating": 8.4,
+    "poster": "/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg"
   },
   {
     "title": "I Saw the Sun",
@@ -26906,7 +26948,7 @@
   {
     "title": "Barney's Version",
     "year": 2010,
-    "rating": 7.3,
+    "rating": 7.2,
     "poster": "/vdsSaFbBWl8N6RV2XJuPBFyKeV8.jpg"
   },
   {
@@ -27580,6 +27622,12 @@
     "year": 2012,
     "rating": 5.7,
     "poster": "/vEQZW279igbQpgQ0SwKuxzxV8UU.jpg"
+  },
+  {
+    "title": "Late Night with the Devil",
+    "year": 2023,
+    "rating": 7,
+    "poster": "/mu8LRWT9GHkfiyHm7kgxT6YNvMW.jpg"
   },
   {
     "title": "Restless",
@@ -28366,6 +28414,12 @@
     "year": 2025,
     "rating": 6.9,
     "poster": "/55of0Vy7m32hSRZKsCyyDjZn4AC.jpg"
+  },
+  {
+    "title": "Wild Horse Nine",
+    "year": 2026,
+    "rating": 8.1,
+    "poster": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg"
   },
   {
     "title": "Silent Night",
@@ -31058,7 +31112,7 @@
   {
     "title": "Lore",
     "year": 2012,
-    "rating": 7.1,
+    "rating": 7,
     "poster": "/1yWoAyREEPDfyVnOgHUVfLVitmZ.jpg"
   },
   {
@@ -32742,6 +32796,12 @@
     "poster": "/734OOkr69mt8lyPk8iw3TwgQ90R.jpg"
   },
   {
+    "title": "The Best Christmas Pageant Ever",
+    "year": 2024,
+    "rating": 6.8,
+    "poster": "/6XjvhydAlXbQodoWbIf77H0Dd9R.jpg"
+  },
+  {
     "title": "Sarfira",
     "year": 2024,
     "rating": 6.9,
@@ -33872,7 +33932,7 @@
   {
     "title": "The Order",
     "year": 2024,
-    "rating": 6.8,
+    "rating": 6.7,
     "poster": "/r3BPhDb45sy87kNV41Q1TwCL6BS.jpg"
   },
   {
@@ -34274,7 +34334,7 @@
   {
     "title": "Maatrubhumi: May War Rest in Peace",
     "year": 2026,
-    "rating": 8.2,
+    "rating": 8,
     "poster": "/si4RdbdCGZSy39N2EzN8dabszim.jpg"
   },
   {
@@ -34568,7 +34628,7 @@
   {
     "title": "Oficina do Diabo",
     "year": 2025,
-    "rating": 7.8,
+    "rating": 7.9,
     "poster": "/1FLLIBXhSrqtGlmgmKylBeEIOaJ.jpg"
   },
   {
@@ -35360,7 +35420,7 @@
   {
     "title": "Fall 2: Deadpoint",
     "year": 2026,
-    "rating": 5.2,
+    "rating": 5.3,
     "poster": "/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg"
   },
   {
@@ -35410,6 +35470,12 @@
     "year": 2025,
     "rating": 7.3,
     "poster": "/9vaw9Az5tPLMjNLj426KgKsp0k8.jpg"
+  },
+  {
+    "title": "Dune: Part Three",
+    "year": 2026,
+    "rating": 7.9,
+    "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
   },
   {
     "title": "The Miracle",
@@ -35660,7 +35726,7 @@
   {
     "title": "The Paradise",
     "year": 2026,
-    "rating": 5.5,
+    "rating": 5.4,
     "poster": "/smghVMoMWSIFi5dgIz4w1UIcEcY.jpg"
   },
   {
@@ -35996,7 +36062,7 @@
   {
     "title": "Behzat Ç.: Ankara Is on Fire",
     "year": 2013,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/AqxFA7U5RdSVq5Y8CbkbU6uglZJ.jpg"
   },
   {
@@ -36392,7 +36458,7 @@
   {
     "title": "Manjhi: The Mountain Man",
     "year": 2015,
-    "rating": 8,
+    "rating": 7.9,
     "poster": "/nmFL0KThULuggh7DxUimi5XTTWu.jpg"
   },
   {
@@ -36416,7 +36482,7 @@
   {
     "title": "O.M: Operation Mole",
     "year": 2026,
-    "rating": 8.6,
+    "rating": 8.2,
     "poster": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg"
   },
   {
@@ -36546,6 +36612,12 @@
     "poster": "/2NE7yN45zo19o4LJr6JFxDWmh2b.jpg"
   },
   {
+    "title": "Focker In-Law",
+    "year": 2026,
+    "rating": 6.3,
+    "poster": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg"
+  },
+  {
     "title": "Race",
     "year": 2016,
     "rating": 7.1,
@@ -36560,7 +36632,7 @@
   {
     "title": "Cocktail 2",
     "year": 2026,
-    "rating": 6.4,
+    "rating": 6.3,
     "poster": "/oIQmtByV1LtEQSwM4EpdLTyoSlM.jpg"
   },
   {
@@ -36620,7 +36692,7 @@
   {
     "title": "Fjord",
     "year": 2026,
-    "rating": 7.5,
+    "rating": 7.4,
     "poster": "/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg"
   },
   {
@@ -36650,7 +36722,7 @@
   {
     "title": "La bola negra",
     "year": 2026,
-    "rating": 8.1,
+    "rating": 8,
     "poster": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg"
   },
   {
@@ -36734,7 +36806,7 @@
   {
     "title": "Your Mother Your Mother Your Mother",
     "year": 2026,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/58g3PjU11nBszOWc836lC8t2Mzi.jpg"
   },
   {
@@ -37244,7 +37316,7 @@
   {
     "title": "Dulhaniya Le Aaeegi",
     "year": 2026,
-    "rating": 6.1,
+    "rating": 5.9,
     "poster": "/dNLoaglvhEYvDGSXnn1mBvE7PVG.jpg"
   },
   {
@@ -37446,6 +37518,12 @@
     "poster": "/nnkxdFeY7YAgnicxkvwuxY7gVaT.jpg"
   },
   {
+    "title": "Eetha",
+    "year": 2026,
+    "rating": 9,
+    "poster": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg"
+  },
+  {
     "title": "Baby Driver",
     "year": 2017,
     "rating": 7.5,
@@ -37462,6 +37540,12 @@
     "year": 2016,
     "rating": 6.5,
     "poster": "/b4niGo8hpxIpmAZsGkpZK4mXiDo.jpg"
+  },
+  {
+    "title": "Proxies",
+    "year": 2026,
+    "rating": 7.5,
+    "poster": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
   },
   {
     "title": "The Breadwinner",
@@ -38036,7 +38120,7 @@
   {
     "title": "Uttar Da Puttar",
     "year": 2026,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/gRx4Bc6GTwi8L3vq29bnciEuRgL.jpg"
   },
   {
@@ -42140,7 +42224,7 @@
   {
     "title": "Nobody",
     "year": 2021,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/oBgWY00bEFeZ9N25wWVyuQddbAo.jpg"
   },
   {
