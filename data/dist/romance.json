@@ -1346,7 +1346,7 @@
   {
     "title": "Romeo and Juliet",
     "year": 1968,
-    "rating": 7.6,
+    "rating": 7.5,
     "poster": "/vaBQKLbSWkXGTOlsz9ARdJP4lvg.jpg"
   },
   {
@@ -1426,6 +1426,12 @@
     "year": 1969,
     "rating": 7.1,
     "poster": "/uHfThxdQC99LLoe2jKZ1u3vIge2.jpg"
+  },
+  {
+    "title": "The Beguiled",
+    "year": 1971,
+    "rating": 7.1,
+    "poster": "/zfYYQxt0rjrgEVTbpBQ2oVWlVfV.jpg"
   },
   {
     "title": "Harold and Maude",
@@ -3018,6 +3024,12 @@
     "poster": "/arWCA8lg0rbdlwHUMvI46LNDhnL.jpg"
   },
   {
+    "title": "Faraway, So Close!",
+    "year": 1993,
+    "rating": 7.2,
+    "poster": "/5VaPw0NgM4DloukmQTggzgvD4rb.jpg"
+  },
+  {
     "title": "Indecent Proposal",
     "year": 1993,
     "rating": 6.1,
@@ -3404,7 +3416,7 @@
   {
     "title": "Home for the Holidays",
     "year": 1995,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/3zqlKdOttWyExzopVxglz50Vjxq.jpg"
   },
   {
@@ -4778,7 +4790,7 @@
   {
     "title": "The Princess Diaries",
     "year": 2001,
-    "rating": 6.4,
+    "rating": 6.5,
     "poster": "/7axhsbEzFan6HQQ1aMOy7w3CFRx.jpg"
   },
   {
@@ -4832,7 +4844,7 @@
   {
     "title": "Maid in Manhattan",
     "year": 2002,
-    "rating": 5.4,
+    "rating": 5.5,
     "poster": "/gnEuTYH3jhHxl80QyoPfZjEYd0J.jpg"
   },
   {
@@ -4904,7 +4916,7 @@
   {
     "title": "My Big Fat Greek Wedding",
     "year": 2002,
-    "rating": 6.6,
+    "rating": 6.7,
     "poster": "/ztc05ym0T3stnBpRHdxEs3Zwsmp.jpg"
   },
   {
@@ -7424,7 +7436,7 @@
   {
     "title": "Bones and All",
     "year": 2022,
-    "rating": 6.8,
+    "rating": 6.7,
     "poster": "/dBQuk2LkHjrDsSjueirPQg96GCc.jpg"
   },
   {
@@ -7712,7 +7724,7 @@
   {
     "title": "Shikara",
     "year": 2020,
-    "rating": 3.4,
+    "rating": 3.5,
     "poster": "/ncLh2MnAWX7cJVwxIo8TY6uI37U.jpg"
   },
   {
@@ -9302,7 +9314,7 @@
   {
     "title": "Something from Tiffany's",
     "year": 2022,
-    "rating": 6.2,
+    "rating": 6.3,
     "poster": "/hzQV66zQHqWKRjLVphISNOqadIp.jpg"
   },
   {
@@ -10124,7 +10136,7 @@
   {
     "title": "Pooja Meri Jaan",
     "year": 2026,
-    "rating": 6.4,
+    "rating": 6.3,
     "poster": "/g6JmYwvEopRlHCV1NykM5NjSPrw.jpg"
   },
   {
@@ -10712,7 +10724,7 @@
   {
     "title": "Love Li",
     "year": 2024,
-    "rating": 6.5,
+    "rating": 6.4,
     "poster": "/hSWOvggVbTpkYSzolnx2ns4Efoj.jpg"
   },
   {
@@ -11414,7 +11426,7 @@
   {
     "title": "A Merry Little Ex-Mas",
     "year": 2025,
-    "rating": 5.3,
+    "rating": 5.4,
     "poster": "/w4ytu75uJ1b0AgPd0wLm7iZMsWJ.jpg"
   },
   {
@@ -11462,7 +11474,7 @@
   {
     "title": "Awarapan 2",
     "year": 2026,
-    "rating": 5.8,
+    "rating": 5.7,
     "poster": "/8V35iNRx9zVH5OHO0lH6IlfGfZY.jpg"
   },
   {
@@ -11548,6 +11560,12 @@
     "year": 2015,
     "rating": 6.1,
     "poster": "/yz6lmOmsmYuj6AOLG4LIwK5eJZF.jpg"
+  },
+  {
+    "title": "Possible Love",
+    "year": 2026,
+    "rating": 7.5,
+    "poster": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg"
   },
   {
     "title": "One Night Only",
@@ -12418,6 +12436,12 @@
     "year": 2020,
     "rating": 5.5,
     "poster": "/podzoGfamoxObotrMMoH2WIc8nj.jpg"
+  },
+  {
+    "title": "Oh, Ramona!",
+    "year": 2019,
+    "rating": 4.8,
+    "poster": "/mscdZrk8k6VTVOgbVF5IpsaA8sK.jpg"
   },
   {
     "title": "I Want to Eat Your Pancreas",

@@ -38,7 +38,7 @@
   {
     "title": "3 Godfathers",
     "year": 1948,
-    "rating": 7,
+    "rating": 7.1,
     "poster": "/dsVrYIpK2Rcgsr5QrfjBQWee5JE.jpg"
   },
   {
@@ -658,6 +658,12 @@
     "year": 2016,
     "rating": 7,
     "poster": "/aNxU4eZrfiChOgCEtyKWSCExdEi.jpg"
+  },
+  {
+    "title": "Cry Macho",
+    "year": 2021,
+    "rating": 5.7,
+    "poster": "/esrzqq7Ud8yoslFTu3J5HqTJVOQ.jpg"
   },
   {
     "title": "Forsaken",

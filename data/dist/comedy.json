@@ -2454,6 +2454,12 @@
     "poster": "/m8yOFRDVZPxtsr4D2hVdzls6q6t.jpg"
   },
   {
+    "title": "Banana Joe",
+    "year": 1982,
+    "rating": 6.3,
+    "poster": "/jMFM6rbvpglsazWkTBTbF9RUKXH.jpg"
+  },
+  {
     "title": "The Party",
     "year": 1980,
     "rating": 6.7,
@@ -5324,7 +5330,7 @@
   {
     "title": "Home Alone 2: Lost in New York",
     "year": 1992,
-    "rating": 6.9,
+    "rating": 7,
     "poster": "/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg"
   },
   {
@@ -6590,7 +6596,7 @@
   {
     "title": "Home for the Holidays",
     "year": 1995,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/3zqlKdOttWyExzopVxglz50Vjxq.jpg"
   },
   {
@@ -7220,7 +7226,7 @@
   {
     "title": "A Very Brady Sequel",
     "year": 1996,
-    "rating": 5.9,
+    "rating": 6,
     "poster": "/7xqOkzAQvXCLkDtmlWU6HZnOhru.jpg"
   },
   {
@@ -9566,7 +9572,7 @@
   {
     "title": "The Princess Diaries",
     "year": 2001,
-    "rating": 6.4,
+    "rating": 6.5,
     "poster": "/7axhsbEzFan6HQQ1aMOy7w3CFRx.jpg"
   },
   {
@@ -9650,7 +9656,7 @@
   {
     "title": "Maid in Manhattan",
     "year": 2002,
-    "rating": 5.4,
+    "rating": 5.5,
     "poster": "/gnEuTYH3jhHxl80QyoPfZjEYd0J.jpg"
   },
   {
@@ -9854,7 +9860,7 @@
   {
     "title": "My Big Fat Greek Wedding",
     "year": 2002,
-    "rating": 6.6,
+    "rating": 6.7,
     "poster": "/ztc05ym0T3stnBpRHdxEs3Zwsmp.jpg"
   },
   {
@@ -10382,7 +10388,7 @@
   {
     "title": "Visitor Q",
     "year": 2001,
-    "rating": 6.5,
+    "rating": 6.4,
     "poster": "/hkf41ujfmMwHdExD7q4j9DxgBDM.jpg"
   },
   {
@@ -11624,7 +11630,7 @@
   {
     "title": "After the Sunset",
     "year": 2004,
-    "rating": 6.2,
+    "rating": 6.3,
     "poster": "/ldor5Ep0B01TCfwZ2vWWA8VPT6U.jpg"
   },
   {
@@ -15704,7 +15710,7 @@
   {
     "title": "The Addams Family 2",
     "year": 2021,
-    "rating": 5.4,
+    "rating": 5.5,
     "poster": "/ld7YB9vBRp1GM1DT3KmFWSmtBPB.jpg"
   },
   {
@@ -16370,7 +16376,7 @@
   {
     "title": "The Kill Room",
     "year": 2023,
-    "rating": 5.5,
+    "rating": 5.6,
     "poster": "/ciEZWh4fkq394ToQBr91UDUK45O.jpg"
   },
   {
@@ -16460,7 +16466,7 @@
   {
     "title": "I Play Rocky",
     "year": 2026,
-    "rating": 8.2,
+    "rating": 8.1,
     "poster": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg"
   },
   {
@@ -17786,7 +17792,7 @@
   {
     "title": "The Invite",
     "year": 2026,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg"
   },
   {
@@ -19064,7 +19070,7 @@
   {
     "title": "Something from Tiffany's",
     "year": 2022,
-    "rating": 6.2,
+    "rating": 6.3,
     "poster": "/hzQV66zQHqWKRjLVphISNOqadIp.jpg"
   },
   {
@@ -22298,7 +22304,7 @@
   {
     "title": "Dhamaal 4",
     "year": 2026,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/oVij5aEEE6iI4PxB4i0CgKp8h0m.jpg"
   },
   {
@@ -22538,7 +22544,7 @@
   {
     "title": "Matchbox: The Movie",
     "year": 2026,
-    "rating": 5.7,
+    "rating": 5.6,
     "poster": "/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg"
   },
   {
@@ -23306,7 +23312,7 @@
   {
     "title": "Scary Movie",
     "year": 2026,
-    "rating": 4.8,
+    "rating": 4.7,
     "poster": "/znHT8peERZRWG1ME3r0Db0EV8k8.jpg"
   },
   {
@@ -23486,7 +23492,7 @@
   {
     "title": "Hotspot 2 Much",
     "year": 2026,
-    "rating": 5,
+    "rating": 5.1,
     "poster": "/hyjPxlIfljrzdQes1XAABfYvOsj.jpg"
   },
   {
@@ -23756,7 +23762,7 @@
   {
     "title": "A Merry Little Ex-Mas",
     "year": 2025,
-    "rating": 5.3,
+    "rating": 5.4,
     "poster": "/w4ytu75uJ1b0AgPd0wLm7iZMsWJ.jpg"
   },
   {
@@ -23950,6 +23956,12 @@
     "year": 2025,
     "rating": 6.3,
     "poster": "/oLUbL4RtynlTtKd1byseeOCkIZO.jpg"
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "year": 2026,
+    "rating": 7.4,
+    "poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
   },
   {
     "title": "The One and Only Ivan",
@@ -24210,6 +24222,12 @@
     "poster": "/clq4So9spa9cXk3MZy2iMdqkxP2.jpg"
   },
   {
+    "title": "Club Kid",
+    "year": 2026,
+    "rating": 8,
+    "poster": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
+  },
+  {
     "title": "Mission Muh Dikhayi",
     "year": 2025,
     "rating": 8.4,
@@ -24218,7 +24236,7 @@
   {
     "title": "Scene",
     "year": 2026,
-    "rating": 7.8,
+    "rating": 7.7,
     "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
   },
   {
@@ -24296,7 +24314,7 @@
   {
     "title": "Ebenezer",
     "year": 2026,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg"
   },
   {
@@ -24566,7 +24584,7 @@
   {
     "title": "Baththa",
     "year": 2026,
-    "rating": 8.5,
+    "rating": 8.4,
     "poster": "/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg"
   },
   {
@@ -25088,7 +25106,7 @@
   {
     "title": "Ant-Man and the Wasp",
     "year": 2018,
-    "rating": 7,
+    "rating": 6.9,
     "poster": "/cFQEO687n1K6umXbInzocxcnAQz.jpg"
   },
   {
@@ -25868,7 +25886,7 @@
   {
     "title": "Jay and Silent Bob Reboot",
     "year": 2019,
-    "rating": 5.6,
+    "rating": 5.7,
     "poster": "/5uGl5lbcpGLTvtLwBMnfRC0Az5u.jpg"
   },
   {
@@ -26182,6 +26200,12 @@
     "year": 2020,
     "rating": 5.5,
     "poster": "/podzoGfamoxObotrMMoH2WIc8nj.jpg"
+  },
+  {
+    "title": "Oh, Ramona!",
+    "year": 2019,
+    "rating": 4.8,
+    "poster": "/mscdZrk8k6VTVOgbVF5IpsaA8sK.jpg"
   },
   {
     "title": "Simmba",
@@ -26578,6 +26602,12 @@
     "year": 2022,
     "rating": 7.3,
     "poster": "/xWic7kPq13oRxYjbGLApXCnc7pz.jpg"
+  },
+  {
+    "title": "Send Help",
+    "year": 2026,
+    "rating": 6.7,
+    "poster": "/zbJWVHOtj3ljBzWgL1P8pxP03Up.jpg"
   },
   {
     "title": "Paddleton",

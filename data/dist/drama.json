@@ -78,6 +78,12 @@
     "poster": "/wr8Pt1GO87cwB3210TO3JTNDsUc.jpg"
   },
   {
+    "title": "Napoleon",
+    "year": 1927,
+    "rating": 8.2,
+    "poster": "/kwudEzOQcihoNhCYZPhT9XqU4hG.jpg"
+  },
+  {
     "title": "Sunrise",
     "year": 1927,
     "rating": 8.1,
@@ -608,7 +614,7 @@
   {
     "title": "Sergeant York",
     "year": 1941,
-    "rating": 7.6,
+    "rating": 7.7,
     "poster": "/54LTgyRHSixyeeFhLtCFj0SMAQ3.jpg"
   },
   {
@@ -1106,7 +1112,7 @@
   {
     "title": "3 Godfathers",
     "year": 1948,
-    "rating": 7,
+    "rating": 7.1,
     "poster": "/dsVrYIpK2Rcgsr5QrfjBQWee5JE.jpg"
   },
   {
@@ -2204,7 +2210,7 @@
   {
     "title": "Sweet Smell of Success",
     "year": 1957,
-    "rating": 8,
+    "rating": 7.9,
     "poster": "/akzvV8JasNrgEl5iAP9K6zPHGJe.jpg"
   },
   {
@@ -3248,7 +3254,7 @@
   {
     "title": "The Ipcress File",
     "year": 1965,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/iCNRK7NVhBvNpiyMRmCpTBFNoLO.jpg"
   },
   {
@@ -3674,7 +3680,7 @@
   {
     "title": "Romeo and Juliet",
     "year": 1968,
-    "rating": 7.6,
+    "rating": 7.5,
     "poster": "/vaBQKLbSWkXGTOlsz9ARdJP4lvg.jpg"
   },
   {
@@ -4098,6 +4104,12 @@
     "poster": "/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg"
   },
   {
+    "title": "Dirty Harry",
+    "year": 1971,
+    "rating": 7.7,
+    "poster": "/scl2JDHzYoIEs5xyYy5ITCfyY0G.jpg"
+  },
+  {
     "title": "Fiddler on the Roof",
     "year": 1971,
     "rating": 8,
@@ -4240,6 +4252,12 @@
     "year": 1971,
     "rating": 7.2,
     "poster": "/8GSjw941Maq4oDvbYqbyc6UM8WH.jpg"
+  },
+  {
+    "title": "A Cop",
+    "year": 1972,
+    "rating": 7,
+    "poster": "/gICgcF0VuxW13XeHeeUEKlAkyOE.jpg"
   },
   {
     "title": "Walkabout",
@@ -5594,7 +5612,7 @@
   {
     "title": "Brubaker",
     "year": 1980,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/fjf3elnOC32m1BdNyxiL8CzNc6t.jpg"
   },
   {
@@ -6334,6 +6352,12 @@
     "year": 1983,
     "rating": 4.8,
     "poster": "/mFyTQt1HRlqr5SCEkuO4NoHM5B9.jpg"
+  },
+  {
+    "title": "Sudden Impact",
+    "year": 1983,
+    "rating": 6.6,
+    "poster": "/fSADY0EEM7ntpK5IwumcGS4UNNE.jpg"
   },
   {
     "title": "Tender Mercies",
@@ -7136,7 +7160,7 @@
   {
     "title": "Babette's Feast",
     "year": 1987,
-    "rating": 7.7,
+    "rating": 7.8,
     "poster": "/3ibptSbnAHd0SUBnOKapNZQBpCl.jpg"
   },
   {
@@ -9498,6 +9522,12 @@
     "poster": "/3NcIkKxaO2SmRVsG1v50XhtmL0f.jpg"
   },
   {
+    "title": "Faraway, So Close!",
+    "year": 1993,
+    "rating": 7.2,
+    "poster": "/5VaPw0NgM4DloukmQTggzgvD4rb.jpg"
+  },
+  {
     "title": "Indecent Proposal",
     "year": 1993,
     "rating": 6.1,
@@ -10604,7 +10634,7 @@
   {
     "title": "Home for the Holidays",
     "year": 1995,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/3zqlKdOttWyExzopVxglz50Vjxq.jpg"
   },
   {
@@ -14666,7 +14696,7 @@
   {
     "title": "Maid in Manhattan",
     "year": 2002,
-    "rating": 5.4,
+    "rating": 5.5,
     "poster": "/gnEuTYH3jhHxl80QyoPfZjEYd0J.jpg"
   },
   {
@@ -14822,7 +14852,7 @@
   {
     "title": "My Big Fat Greek Wedding",
     "year": 2002,
-    "rating": 6.6,
+    "rating": 6.7,
     "poster": "/ztc05ym0T3stnBpRHdxEs3Zwsmp.jpg"
   },
   {
@@ -15506,7 +15536,7 @@
   {
     "title": "Visitor Q",
     "year": 2001,
-    "rating": 6.5,
+    "rating": 6.4,
     "poster": "/hkf41ujfmMwHdExD7q4j9DxgBDM.jpg"
   },
   {
@@ -16616,7 +16646,7 @@
   {
     "title": "Alexander",
     "year": 2004,
-    "rating": 5.6,
+    "rating": 5.7,
     "poster": "/jrwQu72sGwGqwE8Ijne89PSIvhp.jpg"
   },
   {
@@ -21332,7 +21362,7 @@
   {
     "title": "Destiny",
     "year": 2006,
-    "rating": 7.7,
+    "rating": 7.6,
     "poster": "/bPlu0FpmWNEQIiUrpHpzDThBaXL.jpg"
   },
   {
@@ -21980,7 +22010,7 @@
   {
     "title": "The Song of Sparrows",
     "year": 2008,
-    "rating": 7.8,
+    "rating": 7.9,
     "poster": "/hPevXwgadyU6ce5F4CZY1XRfq3I.jpg"
   },
   {
@@ -22178,7 +22208,7 @@
   {
     "title": "Bones and All",
     "year": 2022,
-    "rating": 6.8,
+    "rating": 6.7,
     "poster": "/dBQuk2LkHjrDsSjueirPQg96GCc.jpg"
   },
   {
@@ -23078,7 +23108,7 @@
   {
     "title": "Ink",
     "year": 2009,
-    "rating": 6.7,
+    "rating": 6.8,
     "poster": "/9vYyX7c8gZtxuqd6SiRukRb4gRd.jpg"
   },
   {
@@ -23318,7 +23348,7 @@
   {
     "title": "Shikara",
     "year": 2020,
-    "rating": 3.4,
+    "rating": 3.5,
     "poster": "/ncLh2MnAWX7cJVwxIo8TY6uI37U.jpg"
   },
   {
@@ -23968,6 +23998,12 @@
     "year": 2020,
     "rating": 6.3,
     "poster": "/wlP25H14OvKoFORIwuKomZzioA5.jpg"
+  },
+  {
+    "title": "Billie Eilish: The World's a Little Blurry",
+    "year": 2021,
+    "rating": 7.7,
+    "poster": "/bDQ95W5LPHW9FHlPj3QX3jvM9Z7.jpg"
   },
   {
     "title": "Runway 34",
@@ -24680,7 +24716,7 @@
   {
     "title": "I Play Rocky",
     "year": 2026,
-    "rating": 8.2,
+    "rating": 8.1,
     "poster": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg"
   },
   {
@@ -24998,7 +25034,7 @@
   {
     "title": "Three Monkeys",
     "year": 2008,
-    "rating": 7.3,
+    "rating": 7.2,
     "poster": "/tyIKP8SSTkw9xEXAG9lj5jEnIfW.jpg"
   },
   {
@@ -26864,7 +26900,7 @@
   {
     "title": "The Invite",
     "year": 2026,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg"
   },
   {
@@ -29600,7 +29636,7 @@
   {
     "title": "Eden",
     "year": 2012,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/6MWSeVg9KESHpS3wXz4uwSlpd3f.jpg"
   },
   {
@@ -29744,7 +29780,7 @@
   {
     "title": "Avatar: Fire and Ash",
     "year": 2025,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg"
   },
   {
@@ -31766,7 +31802,7 @@
   {
     "title": "Pooja Meri Jaan",
     "year": 2026,
-    "rating": 6.4,
+    "rating": 6.3,
     "poster": "/g6JmYwvEopRlHCV1NykM5NjSPrw.jpg"
   },
   {
@@ -34082,7 +34118,7 @@
   {
     "title": "Love Li",
     "year": 2024,
-    "rating": 6.5,
+    "rating": 6.4,
     "poster": "/hSWOvggVbTpkYSzolnx2ns4Efoj.jpg"
   },
   {
@@ -34334,7 +34370,7 @@
   {
     "title": "Maatrubhumi: May War Rest in Peace",
     "year": 2026,
-    "rating": 8,
+    "rating": 7.8,
     "poster": "/si4RdbdCGZSy39N2EzN8dabszim.jpg"
   },
   {
@@ -34490,7 +34526,7 @@
   {
     "title": "Ramayana",
     "year": 2026,
-    "rating": 8.1,
+    "rating": 8,
     "poster": "/dPrtk4iNf6T5w8fWfg4uxDDbJSW.jpg"
   },
   {
@@ -34554,7 +34590,7 @@
     "poster": "/562SAxZP1sLuYqDDTuODu3hdGyx.jpg"
   },
   {
-    "title": "Punjab '95",
+    "title": "Satluj",
     "year": 2026,
     "rating": 8.7,
     "poster": "/hm4ou83RwLVwNj3HsmQuqC1qkWy.jpg"
@@ -34576,6 +34612,12 @@
     "year": 2023,
     "rating": 6.9,
     "poster": "/q5OshR7S6ZKWvPr5lqIh5hfUxo2.jpg"
+  },
+  {
+    "title": "King",
+    "year": 2026,
+    "rating": 7.5,
+    "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
   },
   {
     "title": "Priyotoma",
@@ -34628,7 +34670,7 @@
   {
     "title": "Oficina do Diabo",
     "year": 2025,
-    "rating": 7.9,
+    "rating": 7.8,
     "poster": "/1FLLIBXhSrqtGlmgmKylBeEIOaJ.jpg"
   },
   {
@@ -35420,7 +35462,7 @@
   {
     "title": "Fall 2: Deadpoint",
     "year": 2026,
-    "rating": 5.3,
+    "rating": 5.2,
     "poster": "/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg"
   },
   {
@@ -35474,7 +35516,7 @@
   {
     "title": "Dune: Part Three",
     "year": 2026,
-    "rating": 7.9,
+    "rating": 7.8,
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
   },
   {
@@ -35972,7 +36014,7 @@
   {
     "title": "Daayra",
     "year": 2026,
-    "rating": 7.3,
+    "rating": 7.2,
     "poster": "/eAsR8oCZGCOqaxDVt0c0WrRFjrn.jpg"
   },
   {
@@ -36432,6 +36474,12 @@
     "poster": "/dL3Tcv4FU2K85bgnGRBgLjFSrLr.jpg"
   },
   {
+    "title": "Paper Tiger",
+    "year": 2026,
+    "rating": 6.7,
+    "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
+  },
+  {
     "title": "Cake",
     "year": 2014,
     "rating": 6.4,
@@ -36458,7 +36506,7 @@
   {
     "title": "Manjhi: The Mountain Man",
     "year": 2015,
-    "rating": 7.9,
+    "rating": 8,
     "poster": "/nmFL0KThULuggh7DxUimi5XTTWu.jpg"
   },
   {
@@ -36482,7 +36530,7 @@
   {
     "title": "O.M: Operation Mole",
     "year": 2026,
-    "rating": 8.2,
+    "rating": 7.8,
     "poster": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg"
   },
   {
@@ -36878,7 +36926,7 @@
   {
     "title": "Awarapan 2",
     "year": 2026,
-    "rating": 5.8,
+    "rating": 5.7,
     "poster": "/8V35iNRx9zVH5OHO0lH6IlfGfZY.jpg"
   },
   {
@@ -36890,7 +36938,7 @@
   {
     "title": "Ajey: The Untold Story of a Yogi",
     "year": 2025,
-    "rating": 5.4,
+    "rating": 5.5,
     "poster": "/dW4rKpAMTYSw9YvBrTX2FaKIQpv.jpg"
   },
   {
@@ -36924,6 +36972,12 @@
     "poster": "/2HHfIEM4ezgzS2OwrhlpkGBBmhG.jpg"
   },
   {
+    "title": "The Only Living Pickpocket in New York",
+    "year": 2026,
+    "rating": 7,
+    "poster": "/zNh3rksFBTAGC426LBTwQlhehdB.jpg"
+  },
+  {
     "title": "It Was Just an Accident",
     "year": 2025,
     "rating": 7.4,
@@ -36932,7 +36986,7 @@
   {
     "title": "Life Is a Dream",
     "year": 2014,
-    "rating": 4.3,
+    "rating": 4.4,
     "poster": "/fvcOwGRBXStLcFbCCjwlpQDKBIM.jpg"
   },
   {
@@ -37308,6 +37362,12 @@
     "poster": "/zvJPbyWflWHbHMHSdue1n4N69tC.jpg"
   },
   {
+    "title": "Possible Love",
+    "year": 2026,
+    "rating": 7.5,
+    "poster": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg"
+  },
+  {
     "title": "Journey's End",
     "year": 2017,
     "rating": 6.7,
@@ -37372,6 +37432,12 @@
     "year": 2015,
     "rating": 6.4,
     "poster": "/kjZv4IbGdn84Bxqt3aBB6zlWZPK.jpg"
+  },
+  {
+    "title": "Club Kid",
+    "year": 2026,
+    "rating": 8,
+    "poster": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
   },
   {
     "title": "Mission Muh Dikhayi",
@@ -37496,13 +37562,13 @@
   {
     "title": "Gondhal",
     "year": 2025,
-    "rating": 8.1,
+    "rating": 8,
     "poster": "/hUIXIenoIPPhEUFcfR5PBSLX9oZ.jpg"
   },
   {
     "title": "Ebenezer",
     "year": 2026,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg"
   },
   {
@@ -37520,7 +37586,7 @@
   {
     "title": "Eetha",
     "year": 2026,
-    "rating": 9,
+    "rating": 8.9,
     "poster": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg"
   },
   {
@@ -37604,7 +37670,7 @@
   {
     "title": "Hanuman Ansh",
     "year": 2026,
-    "rating": 8.1,
+    "rating": 8,
     "poster": "/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg"
   },
   {
@@ -37844,7 +37910,7 @@
   {
     "title": "Aakhri Sawal",
     "year": 2026,
-    "rating": 5.4,
+    "rating": 5.3,
     "poster": "/9CXBZH6sRJpFTMSaY3wj1jx98F4.jpg"
   },
   {
@@ -38222,7 +38288,7 @@
   {
     "title": "Baththa",
     "year": 2026,
-    "rating": 8.5,
+    "rating": 8.4,
     "poster": "/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg"
   },
   {
@@ -39646,6 +39712,12 @@
     "year": 2017,
     "rating": 7.2,
     "poster": "/rqoezyB51GfhiloOB5ZErg5HXas.jpg"
+  },
+  {
+    "title": "The Little Mermaid",
+    "year": 2018,
+    "rating": 4.3,
+    "poster": "/qEM80vqREgfjk7YhIbl4AgfZ47S.jpg"
   },
   {
     "title": "Horizon Line",

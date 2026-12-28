@@ -1574,7 +1574,7 @@
   {
     "title": "Brubaker",
     "year": 1980,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/fjf3elnOC32m1BdNyxiL8CzNc6t.jpg"
   },
   {
@@ -1676,7 +1676,7 @@
   {
     "title": "Nighthawks",
     "year": 1981,
-    "rating": 6.3,
+    "rating": 6.4,
     "poster": "/2QgpCgOmlgvOPMMC0OrgCv5EKIf.jpg"
   },
   {
@@ -3170,7 +3170,7 @@
   {
     "title": "Freejack",
     "year": 1992,
-    "rating": 5.5,
+    "rating": 5.4,
     "poster": "/lSN8lIX90Az0t1qvIXC4MlCvd9a.jpg"
   },
   {
@@ -3188,7 +3188,7 @@
   {
     "title": "Home Alone 2: Lost in New York",
     "year": 1992,
-    "rating": 6.9,
+    "rating": 7,
     "poster": "/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg"
   },
   {
@@ -6626,7 +6626,7 @@
   {
     "title": "After the Sunset",
     "year": 2004,
-    "rating": 6.2,
+    "rating": 6.3,
     "poster": "/ldor5Ep0B01TCfwZ2vWWA8VPT6U.jpg"
   },
   {
@@ -11204,7 +11204,7 @@
   {
     "title": "Eden",
     "year": 2012,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/6MWSeVg9KESHpS3wXz4uwSlpd3f.jpg"
   },
   {
@@ -12936,7 +12936,7 @@
     "poster": "/562SAxZP1sLuYqDDTuODu3hdGyx.jpg"
   },
   {
-    "title": "Punjab '95",
+    "title": "Satluj",
     "year": 2026,
     "rating": 8.7,
     "poster": "/hm4ou83RwLVwNj3HsmQuqC1qkWy.jpg"
@@ -12946,6 +12946,12 @@
     "year": 2023,
     "rating": 6.9,
     "poster": "/q5OshR7S6ZKWvPr5lqIh5hfUxo2.jpg"
+  },
+  {
+    "title": "King",
+    "year": 2026,
+    "rating": 7.5,
+    "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
   },
   {
     "title": "Kill",
@@ -13478,7 +13484,7 @@
   {
     "title": "Daayra",
     "year": 2026,
-    "rating": 7.3,
+    "rating": 7.2,
     "poster": "/eAsR8oCZGCOqaxDVt0c0WrRFjrn.jpg"
   },
   {
@@ -13662,6 +13668,12 @@
     "poster": "/smxNv18w3zyrMrBC1G0EAuomnTQ.jpg"
   },
   {
+    "title": "Paper Tiger",
+    "year": 2026,
+    "rating": 6.7,
+    "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
+  },
+  {
     "title": "Officer on Duty",
     "year": 2025,
     "rating": 7.5,
@@ -13688,7 +13700,7 @@
   {
     "title": "O.M: Operation Mole",
     "year": 2026,
-    "rating": 8.2,
+    "rating": 7.8,
     "poster": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg"
   },
   {
@@ -13824,6 +13836,12 @@
     "poster": "/AhTO2QWG0tug7yDoh0XoaMhPt3J.jpg"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "year": 2026,
+    "rating": 7.4,
+    "poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+  },
+  {
     "title": "Let's Sin",
     "year": 2014,
     "rating": 7.7,
@@ -13834,6 +13852,12 @@
     "year": 2016,
     "rating": 6.4,
     "poster": "/2HHfIEM4ezgzS2OwrhlpkGBBmhG.jpg"
+  },
+  {
+    "title": "The Only Living Pickpocket in New York",
+    "year": 2026,
+    "rating": 7,
+    "poster": "/zNh3rksFBTAGC426LBTwQlhehdB.jpg"
   },
   {
     "title": "It Was Just an Accident",
@@ -13958,7 +13982,7 @@
   {
     "title": "Scene",
     "year": 2026,
-    "rating": 7.8,
+    "rating": 7.7,
     "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
   },
   {
@@ -14000,7 +14024,7 @@
   {
     "title": "Gondhal",
     "year": 2025,
-    "rating": 8.1,
+    "rating": 8,
     "poster": "/hUIXIenoIPPhEUFcfR5PBSLX9oZ.jpg"
   },
   {

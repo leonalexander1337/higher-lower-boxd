@@ -296,7 +296,7 @@
   {
     "title": "Goldfinger",
     "year": 1964,
-    "rating": 7.7,
+    "rating": 7.6,
     "poster": "/aKNFzaqQgPzsGXnsMc4kJH5hFIV.jpg"
   },
   {
@@ -1044,6 +1044,12 @@
     "poster": "/3xk5cno9BHcnwc97XO9k21aI1Zi.jpg"
   },
   {
+    "title": "Banana Joe",
+    "year": 1982,
+    "rating": 6.3,
+    "poster": "/jMFM6rbvpglsazWkTBTbF9RUKXH.jpg"
+  },
+  {
     "title": "The Cannonball Run",
     "year": 1981,
     "rating": 6.3,
@@ -1094,7 +1100,7 @@
   {
     "title": "Nighthawks",
     "year": 1981,
-    "rating": 6.3,
+    "rating": 6.4,
     "poster": "/2QgpCgOmlgvOPMMC0OrgCv5EKIf.jpg"
   },
   {
@@ -2588,7 +2594,7 @@
   {
     "title": "Freejack",
     "year": 1992,
-    "rating": 5.5,
+    "rating": 5.4,
     "poster": "/lSN8lIX90Az0t1qvIXC4MlCvd9a.jpg"
   },
   {
@@ -5834,7 +5840,7 @@
   {
     "title": "Alexander",
     "year": 2004,
-    "rating": 5.6,
+    "rating": 5.7,
     "poster": "/jrwQu72sGwGqwE8Ijne89PSIvhp.jpg"
   },
   {
@@ -6032,7 +6038,7 @@
   {
     "title": "After the Sunset",
     "year": 2004,
-    "rating": 6.2,
+    "rating": 6.3,
     "poster": "/ldor5Ep0B01TCfwZ2vWWA8VPT6U.jpg"
   },
   {
@@ -8534,7 +8540,7 @@
   {
     "title": "The Fantastic Four: First Steps",
     "year": 2025,
-    "rating": 6.8,
+    "rating": 6.7,
     "poster": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg"
   },
   {
@@ -8564,7 +8570,7 @@
   {
     "title": "Ink",
     "year": 2009,
-    "rating": 6.7,
+    "rating": 6.8,
     "poster": "/9vYyX7c8gZtxuqd6SiRukRb4gRd.jpg"
   },
   {
@@ -12146,7 +12152,7 @@
   {
     "title": "Avatar: Fire and Ash",
     "year": 2025,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg"
   },
   {
@@ -12286,6 +12292,12 @@
     "year": 2026,
     "rating": 7.6,
     "poster": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg"
+  },
+  {
+    "title": "Ray Gunn",
+    "year": 2026,
+    "rating": 7.4,
+    "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
   },
   {
     "title": "Primitive War",
@@ -13046,7 +13058,7 @@
   {
     "title": "Avengers: Doomsday",
     "year": 2026,
-    "rating": 6.8,
+    "rating": 6.6,
     "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
   },
   {
@@ -14222,7 +14234,7 @@
   {
     "title": "War 2",
     "year": 2025,
-    "rating": 5.1,
+    "rating": 5,
     "poster": "/2Yc8Kl2ldPpDzLrG2M5Ddv62FXB.jpg"
   },
   {
@@ -14282,7 +14294,7 @@
   {
     "title": "Dhamaal 4",
     "year": 2026,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/oVij5aEEE6iI4PxB4i0CgKp8h0m.jpg"
   },
   {
@@ -14300,7 +14312,7 @@
   {
     "title": "Maatrubhumi: May War Rest in Peace",
     "year": 2026,
-    "rating": 8,
+    "rating": 7.8,
     "poster": "/si4RdbdCGZSy39N2EzN8dabszim.jpg"
   },
   {
@@ -14408,7 +14420,7 @@
   {
     "title": "Ramayana",
     "year": 2026,
-    "rating": 8.1,
+    "rating": 8,
     "poster": "/dPrtk4iNf6T5w8fWfg4uxDDbJSW.jpg"
   },
   {
@@ -14434,6 +14446,12 @@
     "year": 2015,
     "rating": 7.1,
     "poster": "/wurKlC3VKUgcfsn0K51MJYEleS2.jpg"
+  },
+  {
+    "title": "King",
+    "year": 2026,
+    "rating": 7.5,
+    "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
   },
   {
     "title": "Priyotoma",
@@ -14492,7 +14510,7 @@
   {
     "title": "Matchbox: The Movie",
     "year": 2026,
-    "rating": 5.7,
+    "rating": 5.6,
     "poster": "/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg"
   },
   {
@@ -14942,7 +14960,7 @@
   {
     "title": "Dune: Part Three",
     "year": 2026,
-    "rating": 7.9,
+    "rating": 7.8,
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
   },
   {
@@ -15176,7 +15194,7 @@
   {
     "title": "Shelter",
     "year": 2026,
-    "rating": 6.1,
+    "rating": 6.2,
     "poster": "/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg"
   },
   {
@@ -15236,7 +15254,7 @@
   {
     "title": "The Man with the Iron Heart",
     "year": 2017,
-    "rating": 6.4,
+    "rating": 6.5,
     "poster": "/ZVQfCY2DgCjrm8w2saXvT8Ao3B.jpg"
   },
   {
@@ -15476,7 +15494,7 @@
   {
     "title": "O.M: Operation Mole",
     "year": 2026,
-    "rating": 8.2,
+    "rating": 7.8,
     "poster": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg"
   },
   {
@@ -15668,7 +15686,7 @@
   {
     "title": "Awarapan 2",
     "year": 2026,
-    "rating": 5.8,
+    "rating": 5.7,
     "poster": "/8V35iNRx9zVH5OHO0lH6IlfGfZY.jpg"
   },
   {
@@ -15682,6 +15700,12 @@
     "year": 2016,
     "rating": 7.1,
     "poster": "/sV4lXM32quwminL3TP36nlNPp7Q.jpg"
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "year": 2026,
+    "rating": 7.4,
+    "poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
   },
   {
     "title": "Predator: Killer of Killers",
@@ -15704,7 +15728,7 @@
   {
     "title": "Forgotten Island",
     "year": 2026,
-    "rating": 7.4,
+    "rating": 7.3,
     "poster": "/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg"
   },
   {
@@ -15914,7 +15938,7 @@
   {
     "title": "Puli",
     "year": 2015,
-    "rating": 4.3,
+    "rating": 4.4,
     "poster": "/svgNzSnoZNZoz02QLhgvfDDA11J.jpg"
   },
   {
@@ -15926,7 +15950,7 @@
   {
     "title": "Scene",
     "year": 2026,
-    "rating": 7.8,
+    "rating": 7.7,
     "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
   },
   {
@@ -16250,7 +16274,7 @@
   {
     "title": "Baththa",
     "year": 2026,
-    "rating": 8.5,
+    "rating": 8.4,
     "poster": "/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg"
   },
   {
@@ -16676,7 +16700,7 @@
   {
     "title": "Ant-Man and the Wasp",
     "year": 2018,
-    "rating": 7,
+    "rating": 6.9,
     "poster": "/cFQEO687n1K6umXbInzocxcnAQz.jpg"
   },
   {
@@ -17378,7 +17402,7 @@
   {
     "title": "Jay and Silent Bob Reboot",
     "year": 2019,
-    "rating": 5.6,
+    "rating": 5.7,
     "poster": "/5uGl5lbcpGLTvtLwBMnfRC0Az5u.jpg"
   },
   {
@@ -18212,7 +18236,7 @@
   {
     "title": "The 355",
     "year": 2022,
-    "rating": 5.6,
+    "rating": 5.7,
     "poster": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg"
   },
   {

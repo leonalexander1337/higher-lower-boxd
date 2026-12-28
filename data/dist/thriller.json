@@ -368,7 +368,7 @@
   {
     "title": "Goldfinger",
     "year": 1964,
-    "rating": 7.7,
+    "rating": 7.6,
     "poster": "/aKNFzaqQgPzsGXnsMc4kJH5hFIV.jpg"
   },
   {
@@ -404,7 +404,7 @@
   {
     "title": "The Ipcress File",
     "year": 1965,
-    "rating": 7.2,
+    "rating": 7.1,
     "poster": "/iCNRK7NVhBvNpiyMRmCpTBFNoLO.jpg"
   },
   {
@@ -628,12 +628,6 @@
     "year": 1971,
     "rating": 6.5,
     "poster": "/ooDT0eKrWCxJCsn9JehPkD0QYNj.jpg"
-  },
-  {
-    "title": "Dirty Harry",
-    "year": 1971,
-    "rating": 7.7,
-    "poster": "/scl2JDHzYoIEs5xyYy5ITCfyY0G.jpg"
   },
   {
     "title": "Get Carter",
@@ -1226,7 +1220,7 @@
   {
     "title": "Nighthawks",
     "year": 1981,
-    "rating": 6.3,
+    "rating": 6.4,
     "poster": "/2QgpCgOmlgvOPMMC0OrgCv5EKIf.jpg"
   },
   {
@@ -1372,12 +1366,6 @@
     "year": 1983,
     "rating": 6.7,
     "poster": "/94dMO6kAawyFUk0sCDGIjAnchED.jpg"
-  },
-  {
-    "title": "Sudden Impact",
-    "year": 1983,
-    "rating": 6.6,
-    "poster": "/fSADY0EEM7ntpK5IwumcGS4UNNE.jpg"
   },
   {
     "title": "Uncommon Valor",
@@ -6506,7 +6494,7 @@
   {
     "title": "The Kill Room",
     "year": 2023,
-    "rating": 5.5,
+    "rating": 5.6,
     "poster": "/ciEZWh4fkq394ToQBr91UDUK45O.jpg"
   },
   {
@@ -6752,7 +6740,7 @@
   {
     "title": "The Chalk Line",
     "year": 2022,
-    "rating": 6.1,
+    "rating": 6.2,
     "poster": "/ifxAT8LVbSCxAi290VplTwbEQNh.jpg"
   },
   {
@@ -8150,7 +8138,7 @@
   {
     "title": "Eden",
     "year": 2012,
-    "rating": 6.6,
+    "rating": 6.5,
     "poster": "/6MWSeVg9KESHpS3wXz4uwSlpd3f.jpg"
   },
   {
@@ -9390,12 +9378,6 @@
     "poster": "/wit1VRI9sAbCstuwm3KPgxfYYqo.jpg"
   },
   {
-    "title": "Blackfish",
-    "year": 2013,
-    "rating": 8.1,
-    "poster": "/kCk4mDFE96Mn1AYfEcbxkIiw7ND.jpg"
-  },
-  {
     "title": "The Cloverfield Paradox",
     "year": 2018,
     "rating": 5.5,
@@ -9614,7 +9596,7 @@
   {
     "title": "War 2",
     "year": 2025,
-    "rating": 5.1,
+    "rating": 5,
     "poster": "/2Yc8Kl2ldPpDzLrG2M5Ddv62FXB.jpg"
   },
   {
@@ -10064,7 +10046,7 @@
   {
     "title": "Fall 2: Deadpoint",
     "year": 2026,
-    "rating": 5.3,
+    "rating": 5.2,
     "poster": "/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg"
   },
   {
@@ -10238,7 +10220,7 @@
   {
     "title": "Shelter",
     "year": 2026,
-    "rating": 6.1,
+    "rating": 6.2,
     "poster": "/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg"
   },
   {
@@ -10346,7 +10328,7 @@
   {
     "title": "The Man with the Iron Heart",
     "year": 2017,
-    "rating": 6.4,
+    "rating": 6.5,
     "poster": "/ZVQfCY2DgCjrm8w2saXvT8Ao3B.jpg"
   },
   {
@@ -10486,6 +10468,12 @@
     "year": 2026,
     "rating": 6.5,
     "poster": "/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg"
+  },
+  {
+    "title": "Paper Tiger",
+    "year": 2026,
+    "rating": 6.7,
+    "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
   },
   {
     "title": "Officer on Duty",
@@ -10688,7 +10676,7 @@
   {
     "title": "The Devil's Mouth",
     "year": 2026,
-    "rating": 4.7,
+    "rating": 4.6,
     "poster": "/lH8k9uCWYn2b2gsYleqYBDPbWa8.jpg"
   },
   {
@@ -10916,7 +10904,7 @@
   {
     "title": "Aakhri Sawal",
     "year": 2026,
-    "rating": 5.4,
+    "rating": 5.3,
     "poster": "/9CXBZH6sRJpFTMSaY3wj1jx98F4.jpg"
   },
   {
@@ -12354,12 +12342,6 @@
     "poster": "/lAXONuqg41NwUMuzMiFvicDET9Y.jpg"
   },
   {
-    "title": "Send Help",
-    "year": 2026,
-    "rating": 6.7,
-    "poster": "/zbJWVHOtj3ljBzWgL1P8pxP03Up.jpg"
-  },
-  {
     "title": "Shoplifters",
     "year": 2018,
     "rating": 7.9,
@@ -12434,7 +12416,7 @@
   {
     "title": "The 355",
     "year": 2022,
-    "rating": 5.6,
+    "rating": 5.7,
     "poster": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg"
   },
   {
